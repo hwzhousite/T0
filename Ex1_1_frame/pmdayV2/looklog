@@ -1,0 +1,191 @@
+#!/bin/bash
+# 训练过程监控：读取 yy_train_pm_t0_v1.py 的训练日志（默认 run.txt）
+# 同时兼容两种格式：新的 [MON] key=value 行，和旧的 MPE_Train / MPE_Val / TrainEpoch / ValEpoch 行
+#
+# 用法:
+#   looklog [LOG]               每个 epoch 一行（Train 与 Val 并排）+ 当前批次进度；LOG 缺省为 run.txt
+#   looklog [LOG] -f            实时跟踪（tail -F），每跑完一个 epoch 打一行；加 -b 同时显示批次进度
+#   looklog [LOG] -s            Train / Val 分两张表（每个 epoch 一行，列更全）；加 -a 显示全部字段
+#   looklog [LOG] -b            批次进度表（默认最后 5 行，可配 -n）
+#   looklog [LOG] -n 20         只看最后 N 行
+#   looklog [LOG] -k T.loss,V.loss,V.xcash   自定义列；T./V. 前缀=Train/Val，无前缀=epoch 级字段
+#   looklog [LOG] -o            旧输出：grep MPE 的 Train / Val 原始行
+#
+# 字段（bp=占净值基点/日）: loss xcash(真实超额现金) t0 carry dev(偏离成本) tail(回转成本) force(强制成交惩罚)
+#   forcedV turn devW devMax cashW cashMin gap fail short out bviol；新格式另有 cash down downT bnd bndT nav lr
+#   epoch 级: ep time best(***=验证创新低) bestloss bestep nobetter eptime elapsed lr
+
+LOG=""
+if [ $# -gt 0 ] && [ "${1:0:1}" != "-" ]; then LOG=$1; shift; fi
+if [ -z "$LOG" ]; then
+    if [ -f run.txt ]; then LOG=run.txt
+    else LOG="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)/run.txt"; fi
+fi
+FOLLOW=0; BATCH=0; OLD=0; SPLIT=0; LAST=0; KEYS=""; ALL=0
+while [ $# -gt 0 ]; do
+    case "$1" in
+        -f) FOLLOW=1 ;;
+        -b) BATCH=1 ;;
+        -o) OLD=1 ;;
+        -s) SPLIT=1 ;;
+        -a) ALL=1 ;;
+        -k) shift; KEYS="$1" ;;
+        -n) shift; LAST="$1" ;;
+        -h|--help) sed -n '2,17p' "$0"; exit 0 ;;
+        *) echo "未知参数: $1（looklog -h 看用法）"; exit 1 ;;
+    esac
+    shift
+done
+[ -f "$LOG" ] || { echo "找不到日志文件: $LOG"; exit 1; }
+
+if [ $OLD -eq 1 ]; then
+    echo '======Train======'
+    grep MPE "$LOG" | grep Train
+    echo '======Val========'
+    grep MPE "$LOG" | grep Val
+    exit 0
+fi
+
+EKEYS="ep,time,T.loss,V.loss,best,T.xcash,V.xcash,V.t0,V.dev,V.tail,V.force,T.turn,V.turn,V.devW,V.cashW,V.gap,V.out,eptime"
+SKEYS="ep,time,loss,xcash,t0,carry,dev,tail,force,forcedV,turn,devW,devMax,cashW,cashMin,gap,fail,short,out,bviol,best"
+BKEYS="stage,ep,bat,loss,xcash,t0,dev,tail,turn,devW,cashW,eta"
+[ -n "$KEYS" ] && { EKEYS=$KEYS; SKEYS=$KEYS; }
+
+# mawk 读管道时会整块缓冲，实时模式需 -W interactive
+AWK="awk"
+if awk -W version 2>&1 | grep -qi mawk; then AWK="awk -W interactive"; fi
+
+# MODE: epoch（每 epoch 一行）| split（Train/Val 分表）| batch（批次进度）| follow（实时：epoch 行 + 可选进度）
+parse() {
+    $AWK -v MODE="$1" -v FB="$BATCH" -v EKEYS="$EKEYS" -v SKEYS="$SKEYS" -v BKEYS="$BKEYS" -v ALL="$ALL" '
+    function tok(s, lab,    p, r, c, i) {          # lab 后面的数字（允许 - . % e +）
+        p = index(s, lab); if (p == 0) return ""
+        s = substr(s, p + length(lab)); sub(/^ +/, "", s); r = ""
+        for (i = 1; i <= length(s); i++) { c = substr(s, i, 1); if (index("-0123456789.%e+", c) == 0) break; r = r c }
+        return r
+    }
+    function upto(s, lab, stop,    p) {            # lab 后面直到 stop 的串
+        p = index(s, lab); if (p == 0) return ""
+        s = substr(s, p + length(lab)); p = index(s, stop)
+        return (p ? substr(s, 1, p - 1) : s)
+    }
+    function stamp(s) { return (match(s, /\[[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9] [0-9:]+\]/) ? substr(s, RSTART + 1, RLENGTH - 2) : "") }
+    function put(k, v) { R[k] = v; nO++; O[nO] = k }
+    function oldmetrics(s,    d, c) {             # 旧 trade_metrics_text 格式
+        put("xcash", tok(s, "CASH+:")); put("forcedV", tok(s, "FORCED:")); put("force", tok(s, "惩罚"))
+        put("t0", tok(s, "T0:")); put("carry", tok(s, "CARRY")); put("dev", tok(s, "SHAPE: dev")); put("tail", tok(s, "/tail"))
+        put("turn", tok(s, "TURN:")); d = upto(s, "DEV: ", " "); put("devW", tok(d, "")); put("devMax", tok(d, "/"))
+        c = upto(s, " CASH: ", " "); put("cashW", tok(c, "")); put("cashMin", tok(c, "/"))
+        put("gap", tok(s, "GAP:")); put("fail", tok(s, "FAIL:")); put("short", tok(s, "SHORT:"))
+        put("out", tok(s, "OUT:")); put("bviol", tok(s, "BND:"))
+    }
+    function epnum(x) { sub(/\/.*/, "", x); return x }
+    function w(k) { return (k == "time") ? "%-19s" : (k == "ep" || k == "bat") ? "%9s" : (k == "stage") ? "%-5s" : "%10s" }
+    function emit(keys, src, e,    n, K, i, line, v, k, st) {   # src: E=epoch 合并 / T / V / B=批次
+        n = split(keys, K, ",")
+        if (!hdr[src]) {
+            line = ""; for (i = 1; i <= n; i++) line = line (i > 1 ? " " : "") sprintf(w(K[i]), K[i])
+            print line; hdr[src] = 1
+        }
+        line = ""
+        for (i = 1; i <= n; i++) {
+            k = K[i]; st = src
+            if (src == "E") {
+                if (k ~ /^T\./) { st = "T"; k = substr(k, 3) } else if (k ~ /^V\./) { st = "V"; k = substr(k, 3) }
+                else if (!(("E" SUBSEP e SUBSEP k) in D)) st = (k == "best") ? "V" : "T"   # epoch 级缺省时回退
+            }
+            v = ((st SUBSEP e SUBSEP k) in D) ? D[st, e, k] : "-"
+            if (src == "E" && k == "ep") v = e
+            if (v == "") v = "-"
+            line = line (i > 1 ? " " : "") sprintf(w(K[i]), v)
+        }
+        print line; fflush()
+    }
+    function store(st, e,    k) { for (k in R) D[st, e, k] = R[k] }
+    function batchrow(    k) {
+        nb++; for (k in R) D["B", nb, k] = R[k]
+        if (MODE == "follow" && FB) { printf "  [进度] %s ep=%s bat=%s loss=%s xcash=%s turn=%s eta=%s\n", R["stage"], R["ep"], R["bat"], R["loss"], R["xcash"], R["turn"], R["eta"]; fflush() }
+    }
+    function epochrow(e) { if (!(e in printed)) { printed[e] = 1; if (MODE == "follow") emit(EKEYS, "E", e) } }
+    {
+        line = $0; split("", R); nO = 0
+        if (index(line, "[MON]") > 0) {                     # ---- 新格式 ----
+            hasmon = 1
+            for (i = 1; i <= NF; i++) { p = index($i, "="); if (p > 1) put(substr($i, 1, p - 1), substr($i, p + 1)) }
+            st = R["stage"]; e = epnum(R["ep"]); put("time", stamp(line))
+            if (st == "Epoch") {
+                R["best"] = (R["best"] == "1") ? "***" : (R["best"] == "0" ? "" : R["best"])
+                for (k in R) if (k != "stage") D["E", e, k] = R[k]
+                if (!(e in eseen)) { eseen[e] = 1; elist[++ne] = e }
+                epochrow(e)
+            } else if (st == "Train" || st == "Val") {
+                s1 = substr(st, 1, 1)
+                if (st == "Val") R["best"] = (R["best"] == "1") ? "***" : ""
+                R["ep"] = e
+                store(s1, e); order[s1, ++cnt[s1]] = e
+                if (s1 == "T" && !(e in eseen)) { eseen[e] = 1; elist[++ne] = e }
+                if (ALL && !(s1 in KA)) { ka = "ep,time"; for (i = 1; i <= nO; i++) if (O[i] != "stage" && O[i] != "ep" && O[i] != "time") ka = ka "," O[i]; KA[s1] = ka }
+            } else if (st == "TrainB" || st == "ValB") {
+                R["stage"] = (st == "TrainB") ? "Train" : "Val"; R["ep"] = e; batchrow()
+            }
+            next
+        }
+        if (hasmon) next                                     # 已有新格式时忽略旧行
+        if (match(line, /MPE_(Train|Val):[0-9]/)) {          # ---- 旧格式 epoch 汇总 ----
+            st = (index(line, "MPE_Train:") ? "T" : "V"); lab = (st == "T") ? "MPE_Train:" : "MPE_Val:"
+            e = upto(line, lab, "/")
+            put("ep", e)
+            put("time", stamp(line)); put("loss", tok(line, ":loss:")); oldmetrics(line)
+            if (st == "V") put("best", (index(line, "***") ? "***" : ""))
+            store(st, e); order[st, ++cnt[st]] = e
+            if (st == "T") { if (!(e in eseen)) { eseen[e] = 1; elist[++ne] = e }; epochrow(e) }
+        } else if (match(line, /(Train|Val)Epoch:[0-9]+\/[0-9]+:Batch:/)) {   # ---- 旧格式批次 ----
+            st = (index(line, "TrainEpoch:") ? "Train" : "Val")
+            put("stage", st); put("time", stamp(line)); put("ep", upto(line, st "Epoch:", "/"))
+            put("bat", upto(line, ":Batch:", ":")); put("loss", tok(line, ":loss:")); oldmetrics(line)
+            put("eta", tok(line, ":time:") "s")
+            batchrow()
+        }
+    }
+    END {
+        if (MODE == "follow") exit
+        if (MODE == "split") {
+            for (j = 1; j <= 2; j++) {
+                s1 = (j == 1) ? "T" : "V"; print "======" ((j == 1) ? "Train" : "Val") "======"
+                keys = (ALL && (s1 in KA)) ? KA[s1] : SKEYS
+                for (i = 1; i <= cnt[s1]; i++) emit(keys, s1, order[s1, i])
+            }
+        } else if (MODE == "batch") {
+            for (i = 1; i <= nb; i++) emit(BKEYS, "B", i)
+        } else {
+            for (i = 1; i <= ne; i++) emit(EKEYS, "E", elist[i])
+        }
+    }'
+}
+
+lastn() {  # 保留表头（含 ===== 分节），每节只看最后 N 行
+    awk -v N="${1:-0}" '
+        function flush(  s,i){ if(h!=""){print h; s=(N>0&&c>N)?c-N+1:1; for(i=s;i<=c;i++) print b[i]}; h=""; c=0 }
+        /^======/ {flush(); print; next}
+        h=="" {h=$0; next} {b[++c]=$0}
+        END{flush()}'
+}
+
+if [ $FOLLOW -eq 1 ]; then
+    echo "====== 实时监控 $LOG （Ctrl-C 退出）======"
+    tail -n +1 -F "$LOG" 2>/dev/null | parse follow
+    exit 0
+fi
+if [ $SPLIT -eq 1 ]; then
+    parse split < "$LOG" | lastn "$LAST"; exit 0
+fi
+if [ $BATCH -eq 1 ]; then
+    echo "======批次进度======"
+    [ "$LAST" -gt 0 ] 2>/dev/null || LAST=5
+    parse batch < "$LOG" | lastn "$LAST"; exit 0
+fi
+
+echo "======每个 epoch（T.=Train  V.=Val  best=*** 为验证集创新低）======"
+parse epoch < "$LOG" | lastn "$LAST"
+echo "======当前进度======"
+parse batch < "$LOG" | lastn 1

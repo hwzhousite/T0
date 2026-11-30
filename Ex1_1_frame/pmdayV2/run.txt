@@ -1,0 +1,745 @@
+K-fold trainging, K=#1K-fold trainging, K=#1
+
+K-fold trainging, K=#1
+K-fold trainging, K=#1
+K-fold trainging, K=#1
+K-fold trainging, K=#1
+K-fold trainging, K=#1
+K-fold trainging, K=#1
+[2026-11-29 21:57:42]***训练集时段:[20150101, 20191231]***
+[2026-11-29 21:57:42]***单独验证模式--验证区间:[20200101, 20211231]***
+[2026-11-29 21:57:42]***递增成本: dev(exp c0=0.0 u0=0.0 alpha=2.0 levels=5 p=2.0 use_fee=0) tail(c0=0.0 rho=2.0 steps=6)***
+[2026-11-29 21:57:42]***T0: ratio=0.25 cash=0.1 bars_per_block=6(每日8步,最后一步强制回补) 目标=超额现金 downside_lambda=0.0 bound_lambda=1.0 limit_force_cost=0.001 grad_ckpt=False***
+[2026-11-29 21:57:42]***训练集时段:[20150101, 20191231]***
+[2026-11-29 21:57:42]***单独验证模式--验证区间:[20200101, 20211231]***
+[2026-11-29 21:57:42]***递增成本: dev(exp c0=0.0 u0=0.0 alpha=2.0 levels=5 p=2.0 use_fee=0) tail(c0=0.0 rho=2.0 steps=6)***
+[2026-11-29 21:57:42]***T0: ratio=0.25 cash=0.1 bars_per_block=6(每日8步,最后一步强制回补) 目标=超额现金 downside_lambda=0.0 bound_lambda=1.0 limit_force_cost=0.001 grad_ckpt=False***
+[2026-11-29 21:57:42]***训练集时段:[20150101, 20191231]***
+[2026-11-29 21:57:42]***单独验证模式--验证区间:[20200101, 20211231]***
+[2026-11-29 21:57:42]***递增成本: dev(exp c0=0.0 u0=0.0 alpha=2.0 levels=5 p=2.0 use_fee=0) tail(c0=0.0 rho=2.0 steps=6)***
+[2026-11-29 21:57:42]***T0: ratio=0.25 cash=0.1 bars_per_block=6(每日8步,最后一步强制回补) 目标=超额现金 downside_lambda=0.0 bound_lambda=1.0 limit_force_cost=0.001 grad_ckpt=False***
+[2026-11-29 21:57:42]***训练集时段:[20150101, 20191231]***
+[2026-11-29 21:57:42]***单独验证模式--验证区间:[20200101, 20211231]***
+[2026-11-29 21:57:42]***递增成本: dev(exp c0=0.0 u0=0.0 alpha=2.0 levels=5 p=2.0 use_fee=0) tail(c0=0.0 rho=2.0 steps=6)***
+[2026-11-29 21:57:42]***T0: ratio=0.25 cash=0.1 bars_per_block=6(每日8步,最后一步强制回补) 目标=超额现金 downside_lambda=0.0 bound_lambda=1.0 limit_force_cost=0.001 grad_ckpt=False***
+[2026-11-29 21:57:42]***训练集时段:[20150101, 20191231]***
+[2026-11-29 21:57:42]***单独验证模式--验证区间:[20200101, 20211231]***
+[2026-11-29 21:57:42]***递增成本: dev(exp c0=0.0 u0=0.0 alpha=2.0 levels=5 p=2.0 use_fee=0) tail(c0=0.0 rho=2.0 steps=6)***
+[2026-11-29 21:57:42]***T0: ratio=0.25 cash=0.1 bars_per_block=6(每日8步,最后一步强制回补) 目标=超额现金 downside_lambda=0.0 bound_lambda=1.0 limit_force_cost=0.001 grad_ckpt=False***
+[2026-11-29 21:57:42]***训练集时段:[20150101, 20191231]***
+[2026-11-29 21:57:42]***单独验证模式--验证区间:[20200101, 20211231]***
+[2026-11-29 21:57:42]***递增成本: dev(exp c0=0.0 u0=0.0 alpha=2.0 levels=5 p=2.0 use_fee=0) tail(c0=0.0 rho=2.0 steps=6)***
+[2026-11-29 21:57:42]***T0: ratio=0.25 cash=0.1 bars_per_block=6(每日8步,最后一步强制回补) 目标=超额现金 downside_lambda=0.0 bound_lambda=1.0 limit_force_cost=0.001 grad_ckpt=False***
+[2026-11-29 21:57:42]***训练集时段:[20150101, 20191231]***
+[2026-11-29 21:57:42]***单独验证模式--验证区间:[20200101, 20211231]***
+[2026-11-29 21:57:42]***递增成本: dev(exp c0=0.0 u0=0.0 alpha=2.0 levels=5 p=2.0 use_fee=0) tail(c0=0.0 rho=2.0 steps=6)***
+[2026-11-29 21:57:42]***T0: ratio=0.25 cash=0.1 bars_per_block=6(每日8步,最后一步强制回补) 目标=超额现金 downside_lambda=0.0 bound_lambda=1.0 limit_force_cost=0.001 grad_ckpt=False***
+[2026-11-29 21:57:42]***训练集时段:[20150101, 20191231]***
+[2026-11-29 21:57:42]***单独验证模式--验证区间:[20200101, 20211231]***
+[2026-11-29 21:57:42]***递增成本: dev(exp c0=0.0 u0=0.0 alpha=2.0 levels=5 p=2.0 use_fee=0) tail(c0=0.0 rho=2.0 steps=6)***
+[2026-11-29 21:57:42]***T0: ratio=0.25 cash=0.1 bars_per_block=6(每日8步,最后一步强制回补) 目标=超额现金 downside_lambda=0.0 bound_lambda=1.0 limit_force_cost=0.001 grad_ckpt=False***
+[训练涨跌停] 使用数据集逐 bar 限价；涨停禁买、跌停禁卖；仅作用于成交，不筛股票池
+本次训练全部初始参数:
+num_node: 4
+gpu_num: 8
+batch_size: 3
+agb: 1
+model: PM_T0
+price_target: day
+RUN_MODE: train
+mark: Ex1_1_s1
+save_path: /Haowen/T0/Ex1_1_frame/pmdayV2/output
+epno: 0
+time_step: 98
+bars_per_block: 6
+episode_len: 10
+stride: 1
+stride_val: 100
+d_model: 32
+benchmark_mode: buy_and_hold
+downside_lambda: 0.0
+M: 200
+all_stocks: False
+val_M: 2500
+val_B: 1
+buy_cost: 0.0005
+sell_cost: 0.0005
+initial_capital: 20000000.0
+limit_anomaly: block
+data_root: /data/ch_tick_121f_5m_mmap_2015_2026
+vwap_field: f_p_avg
+layers: 2
+t0_ratio: 0.25
+t0_cash_ratio: 0.1
+bound_lambda: 1.0
+dev_cost_c0: 0.0
+dev_cost_alpha: 2.0
+dev_cost_levels: 5
+dev_cost_form: exp
+dev_cost_threshold: 0.0
+dev_cost_use_fee: 0
+dev_cost_power: 2.0
+tail_cost_c0: 0.0
+tail_cost_rho: 2.0
+tail_cost_steps: 6
+limit_force_cost: 0.001
+restore_ratio: 1.0
+restore_rebase: 1
+grad_clip: 1.0
+grad_ckpt: False
+valid_episode_len: 10
+valid_stride: 5
+stride_shift: True
+num_workers: 2
+train_epochs: 1000
+patience: 10
+learning_rate: 0.0005
+lr_decay: 0.985
+lr_patience: 3
+dropout: 0.5
+GPU: A
+weight_decay: 0.0005
+kfold: 1
+dataset_name: tick_121f_mmap
+scaler_info_path: /data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json
+train_date_area: [20150101, 20191231]
+valid_date_area: [20200101, 20211231]
+valid_date_area_2: [20210101, 20211231]
+src_field_list: ['f_d_code_int', 'f_d_code_id', 'f_d_exchange_id', 'f_d_market_id', 'f_d_industry_id', 'f_d_year', 'f_d_month', 'f_d_day', 'f_d_week', 'f_d_bar_ps', 'f_d_bar_idx', 'f_p_limit_up', 'f_p_limit_down', 'f_s_trade_status', 'f_s_limit_status', 'f_s_is_dividend', 'f_s_is_suspend', 'f_s_is_st', 'f_s_padding_flag', 'f_p_open', 'f_p_high', 'f_p_low', 'f_p_close', 'f_p_prev_close', 'f_p_avg', 'f_p_adj_factor', 'f_p_open_adj', 'f_p_high_adj', 'f_p_low_adj', 'f_p_close_adj', 'f_p_prev_close_adj', 'f_p_avg_adj', 'f_v_trd_vol', 'f_v_trd_amt', 'f_v_trd_cnt', 'f_v_trd_b_vol', 'f_v_trd_b_amt', 'f_v_trd_b_cnt', 'f_v_trd_s_vol', 'f_v_trd_s_amt', 'f_v_trd_s_cnt', 'f_v_trd_nl_vol', 'f_v_trd_nl_amt', 'f_v_trd_nl_cnt', 'f_v_ord_vol', 'f_v_cxl_vol', 'f_v_ord_amt', 'f_v_cxl_amt', 'f_v_ord_cnt', 'f_v_cxl_cnt', 'f_v_ord_b_vol', 'f_v_cxl_b_vol', 'f_v_ord_b_amt', 'f_v_cxl_b_amt', 'f_v_ord_b_cnt', 'f_v_cxl_b_cnt', 'f_v_ord_s_vol', 'f_v_cxl_s_vol', 'f_v_ord_s_amt', 'f_v_cxl_s_amt', 'f_v_ord_s_cnt', 'f_v_cxl_s_cnt', 'f_i_0_trd_sz_amt_day', 'f_i_0_trd_b_sz_amt_day', 'f_i_0_trd_s_sz_amt_day', 'f_i_0_trd_nl_sz_amt_day', 'f_i_0_trd_sz_net_amt_day', 'f_i_0_trd_sz_net_rate_day', 'f_i_1_trd_sz_amt_day', 'f_i_1_trd_b_sz_amt_day', 'f_i_1_trd_s_sz_amt_day', 'f_i_1_trd_nl_sz_amt_day', 'f_i_1_trd_sz_net_amt_day', 'f_i_1_trd_sz_net_rate_day', 'f_i_2_trd_sz_amt_day', 'f_i_2_trd_b_sz_amt_day', 'f_i_2_trd_s_sz_amt_day', 'f_i_2_trd_nl_sz_amt_day', 'f_i_2_trd_sz_net_amt_day', 'f_i_2_trd_sz_net_rate_day', 'f_i_3_trd_sz_amt_day', 'f_i_3_trd_b_sz_amt_day', 'f_i_3_trd_s_sz_amt_day', 'f_i_3_trd_nl_sz_amt_day', 'f_i_3_trd_sz_net_amt_day', 'f_i_3_trd_sz_net_rate_day', 'f_i_0_trd_sz_amt_fix', 'f_i_0_trd_b_sz_amt_fix', 'f_i_0_trd_s_sz_amt_fix', 'f_i_0_trd_nl_sz_amt_fix', 'f_i_0_trd_sz_net_amt_fix', 'f_i_0_trd_sz_net_rate_fix', 'f_i_1_trd_sz_amt_fix', 'f_i_1_trd_b_sz_amt_fix', 'f_i_1_trd_s_sz_amt_fix', 'f_i_1_trd_nl_sz_amt_fix', 'f_i_1_trd_sz_net_amt_fix', 'f_i_1_trd_sz_net_rate_fix', 'f_i_2_trd_sz_amt_fix', 'f_i_2_trd_b_sz_amt_fix', 'f_i_2_trd_s_sz_amt_fix', 'f_i_2_trd_nl_sz_amt_fix', 'f_i_2_trd_sz_net_amt_fix', 'f_i_2_trd_sz_net_rate_fix', 'f_i_3_trd_sz_amt_fix', 'f_i_3_trd_b_sz_amt_fix', 'f_i_3_trd_s_sz_amt_fix', 'f_i_3_trd_nl_sz_amt_fix', 'f_i_3_trd_sz_net_amt_fix', 'f_i_3_trd_sz_net_rate_fix', 'f_i_trd_sz_base_amt_day', 'f_i_trd_sz_base_cnt_day', 'f_s_trd_sz_unstable_day', 'f_i_trd_wait_wavg_ms', 'f_i_trd_wait_avg_ms', 'f_i_trd_wait_p50_ms', 'f_i_trd_wait_min_ms', 'f_i_trd_wait_max_ms', 'f_i_cxl_ord_cnt_rate', 'f_i_trd_ord_cnt_rate', 'f_i_trd_ord_vol_rate']
+execution_price_index: 22
+vwap_index: 24
+volume_index: 32
+amount_index: 33
+open_price_index: 26
+close_price_index: 29
+minute_index: 10
+priceRelatedField: ['f_p_open_adj', 'f_p_high_adj', 'f_p_low_adj', 'f_p_close_adj', 'f_p_prev_close_adj', 'f_p_avg_adj']
+base_price_field: f_p_close_adj
+volume_field: f_v_trd_vol
+mask_channel: ['f_d_code_int', 'f_d_code_id', 'f_d_bar_ps', 'f_d_bar_idx', 'f_p_open', 'f_p_high', 'f_p_low', 'f_p_close', 'f_p_prev_close', 'f_p_avg', 'f_p_limit_up', 'f_p_limit_down', 'f_p_adj_factor', 'f_s_is_suspend', 'f_s_is_st', 'f_s_padding_flag', 'f_s_trd_sz_unstable_day']
+fractional_shares: True
+execution_price_is_raw: True
+shuffle: True
+fast_running_its: 0
+useGPU: True
+device: cuda:0
+multi_device: True
+device_list: [0, 1, 2, 3, 4, 5, 6, 7]
+[训练涨跌停] 使用数据集逐 bar 限价；涨停禁买、跌停禁卖；仅作用于成交，不筛股票池
+[训练涨跌停] 使用数据集逐 bar 限价；涨停禁买、跌停禁卖；仅作用于成交，不筛股票池
+[训练涨跌停] 使用数据集逐 bar 限价；涨停禁买、跌停禁卖；仅作用于成交，不筛股票池
+[训练涨跌停] 使用数据集逐 bar 限价；涨停禁买、跌停禁卖；仅作用于成交，不筛股票池
+[训练涨跌停] 使用数据集逐 bar 限价；涨停禁买、跌停禁卖；仅作用于成交，不筛股票池
+[训练涨跌停] 使用数据集逐 bar 限价；涨停禁买、跌停禁卖；仅作用于成交，不筛股票池
+==============================================================================================================
+Layer (type:depth-idx)                                                                Param #
+==============================================================================================================
+PortfolioModel_T0                                                                     --
+├─DataNormalizer: 1-1                                                                 --
+├─StockRep: 1-2                                                                       3,137
+│    └─Sequential: 2-1                                                                --
+│    │    └─Linear: 3-1                                                               13,440
+│    │    └─GELU: 3-2                                                                 --
+│    │    └─Linear: 3-3                                                               4,128
+│    └─Embedding: 2-2                                                                 1,568
+│    └─LayerNorm: 2-3                                                                 64
+│    └─Encoder: 2-4                                                                   --
+│    │    └─ModuleList: 3-4                                                           34,432
+│    └─LayerNorm: 2-5                                                                 64
+│    └─Sequential: 2-6                                                                --
+│    │    └─Linear: 3-5                                                               165
+│    │    └─GELU: 3-6                                                                 --
+│    │    └─Linear: 3-7                                                               6
+├─Sequential: 1-3                                                                     --
+│    └─Linear: 2-7                                                                    96
+│    └─GELU: 2-8                                                                      --
+│    └─Linear: 2-9                                                                    272
+├─Sequential: 1-4                                                                     --
+│    └─Linear: 2-10                                                                   24
+│    └─GELU: 2-11                                                                     --
+│    └─Linear: 2-12                                                                   72
+├─Sequential: 1-5                                                                     --
+│    └─Linear: 2-13                                                                   40
+│    └─GELU: 2-14                                                                     --
+│    └─Linear: 2-15                                                                   72
+├─Sequential: 1-6                                                                     --
+│    └─LayerNorm: 2-16                                                                128
+│    └─Linear: 2-17                                                                   8,320
+│    └─GELU: 2-18                                                                     --
+│    └─Linear: 2-19                                                                   129
+==============================================================================================================
+Total params: 66,157
+Trainable params: 66,157
+Non-trainable params: 0
+==============================================================================================================
+[训练涨跌停] 使用数据集逐 bar 限价；涨停禁买、跌停禁卖；仅作用于成交，不筛股票池
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] /data/ch_tick_121f_5m_mmap_2015_2026 snapshot=e6e8b7db-4ab4-4251-9208-3e187511a7de 股票=5751 交易日=2656 范围=20150803..20260710；只加载索引，特征按需读取
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.20s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.20s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.20s
+训练集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=1)
+[2026-11-29 21:57:45]***训练集总Batch数:5997,batchSize:3,总样本数:17991
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.20s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.20s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.20s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.20s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.21s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.07s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.07s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.07s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.07s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.07s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.11s
+验证集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=5)
+[2026-11-29 21:57:45]***验证集总Batch数:678,batchSize:3,总样本数:2034
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.11s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.12s
+[建仓] 第0天无有效收盘价的股票 33/600（占 5.5%）：底仓置 0、占位价 1.0；累计 1 个 episode
+[建仓] 第0天无有效收盘价的股票 31/600（占 5.2%）：底仓置 0、占位价 1.0；累计 2 个 episode
+[建仓] 第0天无有效收盘价的股票 19/600（占 3.2%）：底仓置 0、占位价 1.0；累计 3 个 episode
+[建仓] 第0天无有效收盘价的股票 27/600（占 4.5%）：底仓置 0、占位价 1.0；累计 4 个 episode
+[建仓] 第0天无有效收盘价的股票 17/600（占 2.8%）：底仓置 0、占位价 1.0；累计 5 个 episode
+[2026-11-29 21:58:05]TrainEpoch:1/1000:Batch:10/188:loss:0.074442  CASH+: -0.074bp/日  FORCED: 0.005%(惩罚 0.000bp)  T0: -0.074bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 1.638%  DEV: 0.281%/0.423%  CASH: 9.99%/9.51%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.0%  BND: 0.00  OBJ: cash -0.074bp/down 0.282bp/bnd 0  NAV: 0.99809:time:336s
+[2026-11-29 21:58:22]TrainEpoch:1/1000:Batch:20/188:loss:0.049714  CASH+: -0.049bp/日  FORCED: 0.004%(惩罚 0.000bp)  T0: -0.049bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 1.203%  DEV: 0.223%/0.353%  CASH: 9.98%/9.55%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.0%  BND: 0.00  OBJ: cash -0.050bp/down 0.226bp/bnd 0  NAV: 0.99768:time:307s
+[2026-11-29 21:58:41]TrainEpoch:1/1000:Batch:30/188:loss:0.041753  CASH+: -0.041bp/日  FORCED: 0.004%(惩罚 0.000bp)  T0: -0.041bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 1.006%  DEV: 0.205%/0.322%  CASH: 10.02%/9.59%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.0%  BND: 0.00  OBJ: cash -0.042bp/down 0.208bp/bnd 0  NAV: 0.99809:time:288s
+[2026-11-29 21:58:59]TrainEpoch:1/1000:Batch:40/188:loss:0.037154  CASH+: -0.037bp/日  FORCED: 0.004%(惩罚 0.000bp)  T0: -0.037bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 0.908%  DEV: 0.197%/0.309%  CASH: 10.02%/9.60%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.0%  BND: 0.00  OBJ: cash -0.037bp/down 0.197bp/bnd 0  NAV: 0.99812:time:269s
+[2026-11-29 21:59:16]TrainEpoch:1/1000:Batch:50/188:loss:0.031891  CASH+: -0.032bp/日  FORCED: 0.003%(惩罚 0.000bp)  T0: -0.031bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 0.843%  DEV: 0.188%/0.297%  CASH: 9.99%/9.58%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.0%  BND: 0.00  OBJ: cash -0.032bp/down 0.188bp/bnd 0  NAV: 0.99858:time:248s
+[2026-11-29 21:59:33]TrainEpoch:1/1000:Batch:60/188:loss:0.028251  CASH+: -0.028bp/日  FORCED: 0.003%(惩罚 0.000bp)  T0: -0.028bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 0.784%  DEV: 0.178%/0.281%  CASH: 9.99%/9.59%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.0%  BND: 0.00  OBJ: cash -0.028bp/down 0.176bp/bnd 0  NAV: 0.99795:time:228s
+[2026-11-29 21:59:50]TrainEpoch:1/1000:Batch:70/188:loss:0.024735  CASH+: -0.024bp/日  FORCED: 0.003%(惩罚 0.000bp)  T0: -0.024bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 0.723%  DEV: 0.164%/0.261%  CASH: 9.99%/9.61%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.0%  BND: 0.00  OBJ: cash -0.025bp/down 0.161bp/bnd 0  NAV: 0.99786:time:209s
+[2026-11-29 22:00:08]TrainEpoch:1/1000:Batch:80/188:loss:0.021702  CASH+: -0.021bp/日  FORCED: 0.003%(惩罚 0.000bp)  T0: -0.021bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 0.690%  DEV: 0.159%/0.253%  CASH: 9.99%/9.61%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.0%  BND: 0.00  OBJ: cash -0.022bp/down 0.153bp/bnd 0  NAV: 0.99781:time:191s
+[2026-11-29 22:00:25]TrainEpoch:1/1000:Batch:90/188:loss:0.019453  CASH+: -0.019bp/日  FORCED: 0.003%(惩罚 0.000bp)  T0: -0.019bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 0.670%  DEV: 0.154%/0.247%  CASH: 9.99%/9.61%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.0%  BND: 0.00  OBJ: cash -0.019bp/down 0.148bp/bnd 0  NAV: 0.99766:time:173s
+[2026-11-29 22:00:42]TrainEpoch:1/1000:Batch:100/188:loss:0.016585  CASH+: -0.016bp/日  FORCED: 0.004%(惩罚 0.000bp)  T0: -0.016bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 0.649%  DEV: 0.150%/0.243%  CASH: 9.98%/9.62%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.0%  BND: 0.00  OBJ: cash -0.017bp/down 0.144bp/bnd 0  NAV: 0.99776:time:155s
+[2026-11-29 22:01:00]TrainEpoch:1/1000:Batch:110/188:loss:0.013613  CASH+: -0.013bp/日  FORCED: 0.004%(惩罚 0.000bp)  T0: -0.013bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 0.686%  DEV: 0.162%/0.266%  CASH: 9.97%/9.60%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.0%  BND: 0.00  OBJ: cash -0.014bp/down 0.154bp/bnd 0  NAV: 0.99821:time:138s
+[2026-11-29 22:01:18]TrainEpoch:1/1000:Batch:120/188:loss:0.009711  CASH+: -0.009bp/日  FORCED: 0.006%(惩罚 0.001bp)  T0: -0.009bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 0.734%  DEV: 0.175%/0.294%  CASH: 9.96%/9.58%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.0%  BND: 0.00  OBJ: cash -0.010bp/down 0.167bp/bnd 0  NAV: 0.99809:time:120s
+[2026-11-29 22:01:36]TrainEpoch:1/1000:Batch:130/188:loss:0.002277  CASH+: -0.002bp/日  FORCED: 0.007%(惩罚 0.001bp)  T0: -0.001bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 0.973%  DEV: 0.236%/0.421%  CASH: 9.89%/9.46%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.0%  BND: 0.00  OBJ: cash -0.002bp/down 0.234bp/bnd 0  NAV: 0.99833:time:102s
+[2026-11-29 22:01:53]TrainEpoch:1/1000:Batch:140/188:loss:-0.017380  CASH+: 0.018bp/日  FORCED: 0.011%(惩罚 0.001bp)  T0: 0.019bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 1.481%  DEV: 0.349%/0.729%  CASH: 9.79%/9.17%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.0%  BND: 0.00  OBJ: cash 0.017bp/down 0.357bp/bnd 0  NAV: 0.99828:time:85s
+[2026-11-29 22:02:12]TrainEpoch:1/1000:Batch:150/188:loss:-0.045663  CASH+: 0.047bp/日  FORCED: 0.015%(惩罚 0.001bp)  T0: 0.049bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 2.145%  DEV: 0.510%/1.146%  CASH: 9.67%/8.80%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.3%  BND: 0.00  OBJ: cash 0.046bp/down 0.509bp/bnd 8.94e-05  NAV: 0.99815:time:67s
+[2026-11-29 22:02:30]TrainEpoch:1/1000:Batch:160/188:loss:-0.083778  CASH+: 0.088bp/日  FORCED: 0.020%(惩罚 0.002bp)  T0: 0.090bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 2.810%  DEV: 0.673%/1.564%  CASH: 9.55%/8.42%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 0.9%  BND: 0.00  OBJ: cash 0.086bp/down 0.663bp/bnd 0.00206  NAV: 0.99821:time:50s
+[2026-11-29 22:02:48]TrainEpoch:1/1000:Batch:170/188:loss:-0.119076  CASH+: 0.128bp/日  FORCED: 0.024%(惩罚 0.002bp)  T0: 0.130bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 3.541%  DEV: 0.852%/2.005%  CASH: 9.41%/8.01%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 1.6%  BND: 0.00  OBJ: cash 0.126bp/down 0.826bp/bnd 0.00648  NAV: 0.99835:time:32s
+[2026-11-29 22:03:05]TrainEpoch:1/1000:Batch:180/188:loss:-0.163555  CASH+: 0.184bp/日  FORCED: 0.029%(惩罚 0.003bp)  T0: 0.186bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 4.340%  DEV: 1.040%/2.422%  CASH: 9.27%/7.64%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 2.3%  BND: 0.00  OBJ: cash 0.181bp/down 0.987bp/bnd 0.0174  NAV: 0.99853:time:14s
+[2026-11-29 22:03:19]TrainEpoch:1/1000:Batch:188/188:loss:-0.202535  CASH+: 0.232bp/日  FORCED: 0.034%(惩罚 0.003bp)  T0: 0.234bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 5.014%  DEV: 1.191%/2.733%  CASH: 9.21%/7.40%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 2.8%  BND: 0.00  OBJ: cash 0.228bp/down 1.086bp/bnd 0.028  NAV: 0.99853:time:0s
+[2026-11-29 22:03:31]ValEpoch:1/1000:Batch:10/22:loss:-0.867736  CASH+: 1.394bp/日  FORCED: 0.205%(惩罚 0.020bp)  T0: 1.405bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 24.076%  DEV: 5.895%/11.298%  CASH: 7.24%/0.99%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 18.0%  BND: 0.00  OBJ: cash 1.374bp/down 3.383bp/bnd 0.506  NAV: 1.00642:time:12s
+[建仓] 第0天无有效收盘价的股票 4/600（占 0.7%）：底仓置 0、占位价 1.0；累计 200 个 episode
+[2026-11-29 22:03:41]ValEpoch:1/1000:Batch:20/22:loss:-0.832760  CASH+: 1.354bp/日  FORCED: 0.194%(惩罚 0.019bp)  T0: 1.360bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 24.018%  DEV: 5.878%/11.283%  CASH: 7.26%/0.98%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 17.9%  BND: 0.00  OBJ: cash 1.334bp/down 3.370bp/bnd 0.502  NAV: 1.00758:time:2s
+[2026-11-29 22:03:43]ValEpoch:1/1000:Batch:22/22:loss:-0.852629  CASH+: 1.354bp/日  FORCED: 0.194%(惩罚 0.019bp)  T0: 1.360bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 24.043%  DEV: 5.886%/11.290%  CASH: 7.25%/0.98%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 17.9%  BND: 0.00  OBJ: cash 1.335bp/down 3.394bp/bnd 0.503  NAV: 1.00767:time:0s
+[2026-11-29 22:03:43]=====Save model to /Haowen/T0/Ex1_1_frame/pmdayV2/output/Ex1_1_s1.pth=====
+[2026-11-29 22:03:43]=====Save model to /Haowen/T0/Ex1_1_frame/pmdayV2/output/Ex1_1_s1_epoch1.pth=====
+[2026-11-29 22:03:43]MPE_Val:1/1000:loss:-0.852629  CASH+: 1.354bp/日  FORCED: 0.194%(惩罚 0.019bp)  T0: 1.360bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 24.043%  DEV: 5.886%/11.290%  CASH: 7.25%/0.98%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 17.9%  BND: 0.00  OBJ: cash 1.335bp/down 3.394bp/bnd 0.503  NAV: 1.00767***
+[MON] [2026-11-29 22:03:43] stage=Val ep=1 tot=1000 loss=-0.852629 cash=1.335 down=3.394 downT=0.000 bnd=0.5025 bndT=0.5025 xcash=1.354 t0=1.360 carry=0.000 dev=0.000 tail=0.000 force=0.019 forcedV=0.1940% fee=0.0120% turn=24.04% devW=5.89% devMax=11.29% cashW=7.25% cashMin=0.98% gap=0.000% fail=0.00 short=0.0% out=17.9% bviol=0.00 blkB=0.00 blkS=0.00 nav=1.00767 lerr=6.23e-17 lr=5.000e-04 best=1 nobetter=0
+[2026-11-29 22:03:43]MPE_Train:1/1000:loss:-0.202535  CASH+: 0.232bp/日  FORCED: 0.034%(惩罚 0.003bp)  T0: 0.234bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 5.014%  DEV: 1.191%/2.733%  CASH: 9.21%/7.40%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 2.8%  BND: 0.00  OBJ: cash 0.228bp/down 1.086bp/bnd 0.028  NAV: 0.99853
+[MON] [2026-11-29 22:03:43] stage=Train ep=1 tot=1000 loss=-0.202535 cash=0.228 down=1.086 downT=0.000 bnd=0.02802 bndT=0.02802 xcash=0.232 t0=0.234 carry=0.000 dev=0.000 tail=0.000 force=0.003 forcedV=0.0340% fee=0.0025% turn=5.01% devW=1.19% devMax=2.73% cashW=9.21% cashMin=7.40% gap=0.000% fail=0.00 short=0.0% out=2.8% bviol=0.00 blkB=0.00 blkS=0.00 nav=0.99853 lerr=4.72e-17 lr=5.000e-04
+[MON] [2026-11-29 22:03:43] stage=Epoch ep=1/1000 trloss=-0.202535 valoss=-0.852629 best=1 bestloss=-0.852629 bestep=1 nobetter=0 trxcash=0.232 trturn=5.01% vaxcash=1.354 vat0=1.360 vadev=0.000 vatail=0.000 vaturn=24.04% vadevW=5.89% lr=5.000e-04 eptime=358s elapsed=0.10h
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+训练集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=1)
+[2026-11-29 22:03:43]***训练集总Batch数:5997,batchSize:3,总样本数:17991
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[2026-11-29 22:04:03]TrainEpoch:2/1000:Batch:10/188:loss:-0.937377  CASH+: 1.608bp/日  FORCED: 0.198%(惩罚 0.019bp)  T0: 1.610bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 31.874%  DEV: 7.359%/12.442%  CASH: 7.00%/0.76%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 21.4%  BND: 0.00  OBJ: cash 1.588bp/down 4.623bp/bnd 0.651  NAV: 0.99804:time:318s
+[2026-11-29 22:04:21]TrainEpoch:2/1000:Batch:20/188:loss:-0.862382  CASH+: 1.737bp/日  FORCED: 0.222%(惩罚 0.022bp)  T0: 1.731bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 39.146%  DEV: 8.865%/13.728%  CASH: 8.39%/0.82%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 22.0%  BND: 0.00  OBJ: cash 1.715bp/down 4.439bp/bnd 0.853  NAV: 1.00038:time:303s
+[2026-11-29 22:04:39]TrainEpoch:2/1000:Batch:30/188:loss:-0.742076  CASH+: 1.952bp/日  FORCED: 0.252%(惩罚 0.025bp)  T0: 1.940bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 45.523%  DEV: 10.325%/15.021%  CASH: 9.47%/0.78%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 25.3%  BND: 0.00  OBJ: cash 1.927bp/down 4.441bp/bnd 1.18  NAV: 1.00062:time:284s
+[2026-11-29 22:04:57]TrainEpoch:2/1000:Batch:40/188:loss:-0.559843  CASH+: 2.035bp/日  FORCED: 0.274%(惩罚 0.027bp)  T0: 2.018bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 51.033%  DEV: 11.798%/16.448%  CASH: 11.14%/1.06%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 31.3%  BND: 0.00  OBJ: cash 2.008bp/down 4.961bp/bnd 1.45  NAV: 1.00045:time:264s
+[2026-11-29 22:05:14]TrainEpoch:2/1000:Batch:50/188:loss:-0.508393  CASH+: 2.207bp/日  FORCED: 0.289%(惩罚 0.029bp)  T0: 2.187bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 55.141%  DEV: 12.910%/17.489%  CASH: 12.52%/1.12%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 39.8%  BND: 0.00  OBJ: cash 2.178bp/down 5.474bp/bnd 1.67  NAV: 1.00015:time:246s
+[2026-11-29 22:05:33]TrainEpoch:2/1000:Batch:60/188:loss:-0.347102  CASH+: 2.352bp/日  FORCED: 0.297%(惩罚 0.030bp)  T0: 2.328bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 58.289%  DEV: 13.733%/18.211%  CASH: 13.52%/1.14%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 46.7%  BND: 0.00  OBJ: cash 2.322bp/down 5.764bp/bnd 1.98  NAV: 1.00034:time:229s
+[2026-11-29 22:05:51]TrainEpoch:2/1000:Batch:70/188:loss:-0.069752  CASH+: 2.527bp/日  FORCED: 0.305%(惩罚 0.030bp)  T0: 2.497bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 60.961%  DEV: 14.360%/18.744%  CASH: 14.31%/1.14%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 52.3%  BND: 0.00  OBJ: cash 2.496bp/down 6.038bp/bnd 2.43  NAV: 1.00087:time:213s
+[2026-11-29 22:06:09]TrainEpoch:2/1000:Batch:80/188:loss:0.362737  CASH+: 2.699bp/日  FORCED: 0.307%(惩罚 0.031bp)  T0: 2.664bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.853%  DEV: 14.823%/19.140%  CASH: 14.93%/1.21%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 56.1%  BND: 0.00  OBJ: cash 2.668bp/down 6.144bp/bnd 3.03  NAV: 1.00146:time:194s
+[2026-11-29 22:06:27]TrainEpoch:2/1000:Batch:90/188:loss:0.812324  CASH+: 2.921bp/日  FORCED: 0.311%(惩罚 0.031bp)  T0: 2.882bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.974%  DEV: 15.206%/19.460%  CASH: 15.61%/1.40%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 59.4%  BND: 0.00  OBJ: cash 2.890bp/down 6.265bp/bnd 3.7  NAV: 1.00179:time:177s
+[2026-11-29 22:06:46]TrainEpoch:2/1000:Batch:100/188:loss:1.473457  CASH+: 3.064bp/日  FORCED: 0.314%(惩罚 0.031bp)  T0: 3.024bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 64.531%  DEV: 15.557%/19.734%  CASH: 16.32%/1.62%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 62.7%  BND: 0.00  OBJ: cash 3.033bp/down 6.526bp/bnd 4.51  NAV: 1.00170:time:159s
+[2026-11-29 22:07:06]TrainEpoch:2/1000:Batch:110/188:loss:2.234122  CASH+: 3.212bp/日  FORCED: 0.315%(惩罚 0.031bp)  T0: 3.171bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 64.767%  DEV: 15.847%/19.958%  CASH: 16.96%/1.85%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 65.5%  BND: 0.00  OBJ: cash 3.181bp/down 6.779bp/bnd 5.41  NAV: 1.00163:time:142s
+[2026-11-29 22:07:26]TrainEpoch:2/1000:Batch:120/188:loss:3.526297  CASH+: 3.308bp/日  FORCED: 0.315%(惩罚 0.031bp)  T0: 3.265bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 65.229%  DEV: 16.066%/20.142%  CASH: 17.40%/1.89%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 67.4%  BND: 0.00  OBJ: cash 3.277bp/down 6.950bp/bnd 6.8  NAV: 1.00201:time:125s
+[2026-11-29 22:07:45]TrainEpoch:2/1000:Batch:130/188:loss:5.824497  CASH+: 3.358bp/日  FORCED: 0.317%(惩罚 0.032bp)  T0: 3.314bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 65.853%  DEV: 16.194%/20.294%  CASH: 17.58%/1.84%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 68.6%  BND: 0.00  OBJ: cash 3.326bp/down 7.093bp/bnd 9.15  NAV: 1.00191:time:107s
+[2026-11-29 22:08:03]TrainEpoch:2/1000:Batch:140/188:loss:9.861034  CASH+: 3.338bp/日  FORCED: 0.316%(惩罚 0.031bp)  T0: 3.297bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 66.358%  DEV: 16.207%/20.413%  CASH: 17.35%/1.75%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 69.2%  BND: 0.00  OBJ: cash 3.307bp/down 7.140bp/bnd 13.2  NAV: 1.00182:time:88s
+[2026-11-29 22:08:21]TrainEpoch:2/1000:Batch:150/188:loss:10.106971  CASH+: 3.356bp/日  FORCED: 0.315%(惩罚 0.031bp)  T0: 3.316bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 65.945%  DEV: 16.196%/20.526%  CASH: 17.62%/1.91%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 67.7%  BND: 0.00  OBJ: cash 3.325bp/down 7.177bp/bnd 13.4  NAV: 1.00172:time:70s
+[2026-11-29 22:08:41]TrainEpoch:2/1000:Batch:160/188:loss:10.830893  CASH+: 3.422bp/日  FORCED: 0.315%(惩罚 0.031bp)  T0: 3.381bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 65.866%  DEV: 16.125%/20.608%  CASH: 17.68%/1.90%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 66.2%  BND: 0.00  OBJ: cash 3.391bp/down 7.149bp/bnd 14.2  NAV: 1.00189:time:52s
+[2026-11-29 22:08:59]TrainEpoch:2/1000:Batch:170/188:loss:12.917505  CASH+: 3.439bp/日  FORCED: 0.315%(惩罚 0.031bp)  T0: 3.398bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 66.339%  DEV: 16.145%/20.685%  CASH: 17.59%/1.79%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 66.1%  BND: 0.00  OBJ: cash 3.408bp/down 7.164bp/bnd 16.3  NAV: 1.00187:time:33s
+[2026-11-29 22:09:19]TrainEpoch:2/1000:Batch:180/188:loss:15.482714  CASH+: 3.478bp/日  FORCED: 0.315%(惩罚 0.031bp)  T0: 3.437bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 66.561%  DEV: 16.144%/20.753%  CASH: 17.41%/1.71%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 65.8%  BND: 0.00  OBJ: cash 3.447bp/down 7.094bp/bnd 18.9  NAV: 1.00194:time:15s
+[2026-11-29 22:09:33]TrainEpoch:2/1000:Batch:188/188:loss:17.366712  CASH+: 3.483bp/日  FORCED: 0.315%(惩罚 0.031bp)  T0: 3.443bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 66.746%  DEV: 16.101%/20.799%  CASH: 17.14%/1.67%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 65.5%  BND: 0.00  OBJ: cash 3.452bp/down 6.977bp/bnd 20.8  NAV: 1.00187:time:0s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+验证集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=5)
+[2026-11-29 22:09:34]***验证集总Batch数:678,batchSize:3,总样本数:2034
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[建仓] 第0天无有效收盘价的股票 1/600（占 0.2%）：底仓置 0、占位价 1.0；累计 400 个 episode
+[2026-11-29 22:09:46]ValEpoch:2/1000:Batch:10/22:loss:38.694705  CASH+: 4.049bp/日  FORCED: 0.355%(惩罚 0.036bp)  T0: 4.023bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 57.835%  DEV: 14.279%/22.230%  CASH: 12.49%/2.41%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.0%  BND: 0.00  OBJ: cash 4.013bp/down 2.177bp/bnd 42.7  NAV: 1.01097:time:12s
+[2026-11-29 22:09:56]ValEpoch:2/1000:Batch:20/22:loss:39.075507  CASH+: 4.043bp/日  FORCED: 0.348%(惩罚 0.035bp)  T0: 4.020bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 58.049%  DEV: 14.295%/22.231%  CASH: 12.49%/2.27%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.2%  BND: 0.00  OBJ: cash 4.008bp/down 2.184bp/bnd 43.1  NAV: 1.01098:time:2s
+[2026-11-29 22:09:59]ValEpoch:2/1000:Batch:22/22:loss:39.107129  CASH+: 4.045bp/日  FORCED: 0.349%(惩罚 0.035bp)  T0: 4.022bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 58.046%  DEV: 14.298%/22.232%  CASH: 12.50%/2.25%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.3%  BND: 0.00  OBJ: cash 4.010bp/down 2.186bp/bnd 43.1  NAV: 1.01078:time:0s
+[2026-11-29 22:09:59]=====Save model to /Haowen/T0/Ex1_1_frame/pmdayV2/output/Ex1_1_s1_epoch2.pth=====
+[2026-11-29 22:09:59]MPE_Val:2/1000:loss:39.107129  CASH+: 4.045bp/日  FORCED: 0.349%(惩罚 0.035bp)  T0: 4.022bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 58.046%  DEV: 14.298%/22.232%  CASH: 12.50%/2.25%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.3%  BND: 0.00  OBJ: cash 4.010bp/down 2.186bp/bnd 43.1  NAV: 1.01078
+[MON] [2026-11-29 22:09:59] stage=Val ep=2 tot=1000 loss=39.107129 cash=4.010 down=2.186 downT=0.000 bnd=43.1 bndT=43.1 xcash=4.045 t0=4.022 carry=-0.000 dev=0.000 tail=0.000 force=0.035 forcedV=0.3486% fee=0.0290% turn=58.05% devW=14.30% devMax=22.23% cashW=12.50% cashMin=2.25% gap=0.000% fail=0.00 short=0.0% out=47.3% bviol=0.00 blkB=0.00 blkS=0.00 nav=1.01078 lerr=1.02e-16 lr=5.000e-04 best=0 nobetter=1
+[2026-11-29 22:09:59]MPE_Train:2/1000:loss:17.366712  CASH+: 3.483bp/日  FORCED: 0.315%(惩罚 0.031bp)  T0: 3.443bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 66.746%  DEV: 16.101%/20.799%  CASH: 17.14%/1.67%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 65.5%  BND: 0.00  OBJ: cash 3.452bp/down 6.977bp/bnd 20.8  NAV: 1.00187
+[MON] [2026-11-29 22:09:59] stage=Train ep=2 tot=1000 loss=17.366712 cash=3.452 down=6.977 downT=0.000 bnd=20.78 bndT=20.78 xcash=3.483 t0=3.443 carry=-0.000 dev=0.000 tail=0.000 force=0.031 forcedV=0.3149% fee=0.0334% turn=66.75% devW=16.10% devMax=20.80% cashW=17.14% cashMin=1.67% gap=0.000% fail=0.00 short=0.0% out=65.5% bviol=0.00 blkB=0.00 blkS=0.00 nav=1.00187 lerr=1.43e-16 lr=5.000e-04
+[MON] [2026-11-29 22:09:59] stage=Epoch ep=2/1000 trloss=17.366712 valoss=39.107129 best=0 bestloss=-0.852629 bestep=1 nobetter=1 trxcash=3.483 trturn=66.75% vaxcash=4.045 vat0=4.022 vadev=0.000 vatail=0.000 vaturn=58.05% vadevW=14.30% lr=5.000e-04 eptime=374s elapsed=0.20h
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+训练集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=1)
+[2026-11-29 22:09:59]***训练集总Batch数:5997,batchSize:3,总样本数:17991
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[2026-11-29 22:10:19]TrainEpoch:3/1000:Batch:10/188:loss:63.950605  CASH+: 2.781bp/日  FORCED: 0.294%(惩罚 0.029bp)  T0: 2.762bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 72.084%  DEV: 14.975%/22.026%  CASH: 9.39%/0.65%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 58.9%  BND: 0.00  OBJ: cash 2.752bp/down 3.324bp/bnd 66.7  NAV: 1.00086:time:328s
+[2026-11-29 22:10:37]TrainEpoch:3/1000:Batch:20/188:loss:108.166733  CASH+: 1.612bp/日  FORCED: 0.284%(惩罚 0.028bp)  T0: 1.612bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 60.256%  DEV: 13.860%/20.536%  CASH: 6.57%/0.32%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 74.4%  BND: 0.00  OBJ: cash 1.584bp/down 5.550bp/bnd 110  NAV: 0.99990:time:304s
+[2026-11-29 22:10:54]TrainEpoch:3/1000:Batch:30/188:loss:76.629991  CASH+: 0.755bp/日  FORCED: 0.253%(惩罚 0.025bp)  T0: 0.760bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 50.692%  DEV: 12.013%/17.316%  CASH: 6.29%/1.12%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 66.2%  BND: 0.00  OBJ: cash 0.730bp/down 6.382bp/bnd 77.4  NAV: 0.99946:time:281s
+[2026-11-29 22:11:12]TrainEpoch:3/1000:Batch:40/188:loss:57.699368  CASH+: 0.397bp/日  FORCED: 0.224%(惩罚 0.022bp)  T0: 0.399bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 42.561%  DEV: 9.959%/14.346%  CASH: 7.62%/2.81%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 49.8%  BND: 0.00  OBJ: cash 0.375bp/down 5.703bp/bnd 58.1  NAV: 0.99860:time:262s
+[2026-11-29 22:11:29]TrainEpoch:3/1000:Batch:50/188:loss:46.146537  CASH+: 0.333bp/日  FORCED: 0.198%(惩罚 0.020bp)  T0: 0.335bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 35.156%  DEV: 8.167%/11.922%  CASH: 8.03%/3.98%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 39.9%  BND: 0.00  OBJ: cash 0.314bp/down 4.691bp/bnd 46.5  NAV: 0.99925:time:244s
+[2026-11-29 22:11:47]TrainEpoch:3/1000:Batch:60/188:loss:44.187714  CASH+: 0.276bp/日  FORCED: 0.198%(惩罚 0.020bp)  T0: 0.278bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 34.871%  DEV: 8.359%/12.696%  CASH: 7.57%/3.47%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 44.4%  BND: 0.00  OBJ: cash 0.256bp/down 5.083bp/bnd 44.4  NAV: 0.99913:time:225s
+[2026-11-29 22:12:04]TrainEpoch:3/1000:Batch:70/188:loss:39.358612  CASH+: 0.044bp/日  FORCED: 0.195%(惩罚 0.019bp)  T0: 0.047bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 37.542%  DEV: 8.647%/12.950%  CASH: 7.60%/3.42%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 46.2%  BND: 0.00  OBJ: cash 0.025bp/down 5.607bp/bnd 39.4  NAV: 0.99884:time:208s
+[2026-11-29 22:12:22]TrainEpoch:3/1000:Batch:80/188:loss:38.271940  CASH+: 0.006bp/日  FORCED: 0.209%(惩罚 0.021bp)  T0: 0.004bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 39.576%  DEV: 9.882%/14.093%  CASH: 9.44%/4.18%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 50.9%  BND: 0.00  OBJ: cash -0.015bp/down 6.253bp/bnd 38.3  NAV: 0.99905:time:190s
+[2026-11-29 22:12:39]TrainEpoch:3/1000:Batch:90/188:loss:46.039921  CASH+: 0.022bp/日  FORCED: 0.219%(惩罚 0.022bp)  T0: 0.020bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 40.683%  DEV: 10.906%/15.008%  CASH: 10.45%/4.77%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 55.4%  BND: 0.00  OBJ: cash 0.000bp/down 6.369bp/bnd 46  NAV: 0.99882:time:172s
+[2026-11-29 22:12:56]TrainEpoch:3/1000:Batch:100/188:loss:61.725381  CASH+: 0.003bp/日  FORCED: 0.223%(惩罚 0.022bp)  T0: 0.000bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.520%  DEV: 11.733%/15.740%  CASH: 11.09%/5.25%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 59.1%  BND: 0.00  OBJ: cash -0.019bp/down 6.352bp/bnd 61.7  NAV: 0.99889:time:154s
+[2026-11-29 22:13:13]TrainEpoch:3/1000:Batch:110/188:loss:82.853966  CASH+: -0.011bp/日  FORCED: 0.226%(惩罚 0.022bp)  T0: -0.014bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 42.247%  DEV: 12.414%/16.342%  CASH: 11.57%/5.64%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 62.2%  BND: 0.00  OBJ: cash -0.033bp/down 6.307bp/bnd 82.8  NAV: 0.99900:time:137s
+[2026-11-29 22:13:31]TrainEpoch:3/1000:Batch:120/188:loss:106.742242  CASH+: -0.012bp/日  FORCED: 0.229%(惩罚 0.023bp)  T0: -0.016bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 42.923%  DEV: 12.977%/16.841%  CASH: 12.00%/5.95%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 64.8%  BND: 0.00  OBJ: cash -0.035bp/down 6.302bp/bnd 107  NAV: 0.99881:time:119s
+[2026-11-29 22:13:48]TrainEpoch:3/1000:Batch:130/188:loss:129.408083  CASH+: -0.009bp/日  FORCED: 0.228%(惩罚 0.023bp)  T0: -0.013bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 43.625%  DEV: 13.447%/17.262%  CASH: 12.45%/6.22%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 66.9%  BND: 0.00  OBJ: cash -0.032bp/down 6.360bp/bnd 129  NAV: 0.99893:time:101s
+[2026-11-29 22:14:06]TrainEpoch:3/1000:Batch:140/188:loss:143.088966  CASH+: 0.033bp/日  FORCED: 0.228%(惩罚 0.022bp)  T0: 0.028bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 44.818%  DEV: 13.802%/17.622%  CASH: 12.88%/6.45%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 68.3%  BND: 0.00  OBJ: cash 0.010bp/down 6.431bp/bnd 143  NAV: 0.99872:time:84s
+[2026-11-29 22:14:23]TrainEpoch:3/1000:Batch:150/188:loss:142.948052  CASH+: -0.082bp/日  FORCED: 0.228%(惩罚 0.022bp)  T0: -0.088bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 49.392%  DEV: 13.842%/17.928%  CASH: 13.01%/6.29%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 67.1%  BND: 0.00  OBJ: cash -0.105bp/down 6.449bp/bnd 143  NAV: 0.99862:time:66s
+[2026-11-29 22:14:40]TrainEpoch:3/1000:Batch:160/188:loss:136.410671  CASH+: -0.107bp/日  FORCED: 0.234%(惩罚 0.023bp)  T0: -0.115bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 50.858%  DEV: 14.092%/18.199%  CASH: 13.80%/6.49%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 67.8%  BND: 0.00  OBJ: cash -0.130bp/down 6.921bp/bnd 136  NAV: 0.99855:time:49s
+[2026-11-29 22:14:58]TrainEpoch:3/1000:Batch:170/188:loss:129.726860  CASH+: -0.099bp/日  FORCED: 0.240%(惩罚 0.024bp)  T0: -0.110bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 52.262%  DEV: 14.262%/18.427%  CASH: 14.49%/6.66%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 67.4%  BND: 0.00  OBJ: cash -0.123bp/down 7.325bp/bnd 130  NAV: 0.99829:time:31s
+[2026-11-29 22:15:15]TrainEpoch:3/1000:Batch:180/188:loss:123.942814  CASH+: -0.054bp/日  FORCED: 0.243%(惩罚 0.024bp)  T0: -0.067bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 53.259%  DEV: 14.251%/18.581%  CASH: 14.93%/6.82%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 64.6%  BND: 0.00  OBJ: cash -0.078bp/down 7.490bp/bnd 124  NAV: 0.99819:time:14s
+[2026-11-29 22:15:29]TrainEpoch:3/1000:Batch:188/188:loss:120.158751  CASH+: 0.021bp/日  FORCED: 0.245%(惩罚 0.024bp)  T0: 0.008bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 53.139%  DEV: 14.180%/18.567%  CASH: 15.16%/6.93%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 62.2%  BND: 0.00  OBJ: cash -0.003bp/down 7.519bp/bnd 120  NAV: 0.99835:time:0s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+验证集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=5)
+[2026-11-29 22:15:30]***验证集总Batch数:678,batchSize:3,总样本数:2034
+[建仓] 第0天无有效收盘价的股票 3/600（占 0.5%）：底仓置 0、占位价 1.0；累计 600 个 episode
+[2026-11-29 22:15:41]ValEpoch:3/1000:Batch:10/22:loss:41.917876  CASH+: 2.002bp/日  FORCED: 0.298%(惩罚 0.030bp)  T0: 1.974bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 39.361%  DEV: 10.731%/16.647%  CASH: 18.72%/9.24%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 4.4%  BND: 0.00  OBJ: cash 1.972bp/down 4.501bp/bnd 43.9  NAV: 1.00814:time:12s
+[2026-11-29 22:15:51]ValEpoch:3/1000:Batch:20/22:loss:42.021436  CASH+: 1.977bp/日  FORCED: 0.299%(惩罚 0.030bp)  T0: 1.948bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 39.346%  DEV: 10.730%/16.655%  CASH: 18.71%/9.23%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 4.4%  BND: 0.00  OBJ: cash 1.947bp/down 4.555bp/bnd 44  NAV: 1.00821:time:2s
+[2026-11-29 22:15:53]ValEpoch:3/1000:Batch:22/22:loss:41.871070  CASH+: 1.976bp/日  FORCED: 0.301%(惩罚 0.030bp)  T0: 1.946bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 39.340%  DEV: 10.730%/16.652%  CASH: 18.71%/9.22%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 4.4%  BND: 0.00  OBJ: cash 1.946bp/down 4.538bp/bnd 43.9  NAV: 1.00811:time:0s
+[2026-11-29 22:15:53]=====Save model to /Haowen/T0/Ex1_1_frame/pmdayV2/output/Ex1_1_s1_epoch3.pth=====
+[2026-11-29 22:15:53]MPE_Val:3/1000:loss:41.871070  CASH+: 1.976bp/日  FORCED: 0.301%(惩罚 0.030bp)  T0: 1.946bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 39.340%  DEV: 10.730%/16.652%  CASH: 18.71%/9.22%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 4.4%  BND: 0.00  OBJ: cash 1.946bp/down 4.538bp/bnd 43.9  NAV: 1.00811
+[MON] [2026-11-29 22:15:53] stage=Val ep=3 tot=1000 loss=41.871070 cash=1.946 down=4.538 downT=0.000 bnd=43.86 bndT=43.86 xcash=1.976 t0=1.946 carry=0.000 dev=0.000 tail=0.000 force=0.030 forcedV=0.3008% fee=0.0197% turn=39.34% devW=10.73% devMax=16.65% cashW=18.71% cashMin=9.22% gap=0.000% fail=0.00 short=0.0% out=4.4% bviol=0.00 blkB=0.00 blkS=0.00 nav=1.00811 lerr=1.49e-16 lr=5.000e-04 best=0 nobetter=2
+[2026-11-29 22:15:53]MPE_Train:3/1000:loss:120.158751  CASH+: 0.021bp/日  FORCED: 0.245%(惩罚 0.024bp)  T0: 0.008bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 53.139%  DEV: 14.180%/18.567%  CASH: 15.16%/6.93%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 62.2%  BND: 0.00  OBJ: cash -0.003bp/down 7.519bp/bnd 120  NAV: 0.99835
+[MON] [2026-11-29 22:15:53] stage=Train ep=3 tot=1000 loss=120.158751 cash=-0.003 down=7.519 downT=0.000 bnd=120.3 bndT=120.3 xcash=0.021 t0=0.008 carry=-0.000 dev=0.000 tail=0.000 force=0.024 forcedV=0.2447% fee=0.0266% turn=53.14% devW=14.18% devMax=18.57% cashW=15.16% cashMin=6.93% gap=0.000% fail=0.00 short=0.0% out=62.2% bviol=0.00 blkB=0.00 blkS=0.00 nav=0.99835 lerr=1.19e-16 lr=5.000e-04
+[MON] [2026-11-29 22:15:53] stage=Epoch ep=3/1000 trloss=120.158751 valoss=41.871070 best=0 bestloss=-0.852629 bestep=1 nobetter=2 trxcash=0.021 trturn=53.14% vaxcash=1.976 vat0=1.946 vadev=0.000 vatail=0.000 vaturn=39.34% vadevW=10.73% lr=5.000e-04 eptime=353s elapsed=0.30h
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+训练集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=1)
+[2026-11-29 22:15:53]***训练集总Batch数:5997,batchSize:3,总样本数:17991
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[2026-11-29 22:16:13]TrainEpoch:4/1000:Batch:10/188:loss:41.129421  CASH+: 2.329bp/日  FORCED: 0.228%(惩罚 0.023bp)  T0: 2.294bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 42.752%  DEV: 10.227%/16.121%  CASH: 18.23%/9.10%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 5.1%  BND: 0.00  OBJ: cash 2.306bp/down 5.998bp/bnd 43.4  NAV: 0.99959:time:321s
+[2026-11-29 22:16:31]TrainEpoch:4/1000:Batch:20/188:loss:40.162998  CASH+: 2.268bp/日  FORCED: 0.231%(惩罚 0.023bp)  T0: 2.233bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.443%  DEV: 10.077%/15.885%  CASH: 18.19%/9.14%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 4.9%  BND: 0.00  OBJ: cash 2.245bp/down 5.955bp/bnd 42.4  NAV: 0.99964:time:302s
+[2026-11-29 22:16:49]TrainEpoch:4/1000:Batch:30/188:loss:39.153083  CASH+: 2.326bp/日  FORCED: 0.233%(惩罚 0.023bp)  T0: 2.291bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 40.876%  DEV: 10.121%/15.928%  CASH: 18.39%/9.26%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 4.6%  BND: 0.00  OBJ: cash 2.302bp/down 6.003bp/bnd 41.5  NAV: 0.99965:time:283s
+[2026-11-29 22:17:07]TrainEpoch:4/1000:Batch:40/188:loss:40.258639  CASH+: 2.453bp/日  FORCED: 0.235%(惩罚 0.024bp)  T0: 2.416bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 40.961%  DEV: 10.140%/16.023%  CASH: 18.45%/9.31%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 4.6%  BND: 0.00  OBJ: cash 2.430bp/down 5.885bp/bnd 42.7  NAV: 1.00021:time:267s
+[2026-11-29 22:17:26]TrainEpoch:4/1000:Batch:50/188:loss:41.974107  CASH+: 2.604bp/日  FORCED: 0.236%(惩罚 0.024bp)  T0: 2.566bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.562%  DEV: 10.232%/16.178%  CASH: 18.51%/9.35%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 4.8%  BND: 0.00  OBJ: cash 2.581bp/down 5.828bp/bnd 44.6  NAV: 1.00064:time:252s
+[2026-11-29 22:17:45]TrainEpoch:4/1000:Batch:60/188:loss:42.881704  CASH+: 2.798bp/日  FORCED: 0.241%(惩罚 0.024bp)  T0: 2.759bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 42.464%  DEV: 10.422%/16.368%  CASH: 18.65%/9.37%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 5.1%  BND: 0.00  OBJ: cash 2.774bp/down 5.824bp/bnd 45.7  NAV: 1.00040:time:234s
+[2026-11-29 22:18:03]TrainEpoch:4/1000:Batch:70/188:loss:45.172892  CASH+: 2.906bp/日  FORCED: 0.245%(惩罚 0.025bp)  T0: 2.864bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 43.924%  DEV: 11.023%/16.751%  CASH: 19.23%/9.40%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 6.7%  BND: 0.00  OBJ: cash 2.881bp/down 6.227bp/bnd 48.1  NAV: 1.00125:time:216s
+[2026-11-29 22:18:21]TrainEpoch:4/1000:Batch:80/188:loss:47.527625  CASH+: 3.028bp/日  FORCED: 0.252%(惩罚 0.025bp)  T0: 2.984bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 45.308%  DEV: 11.577%/17.164%  CASH: 19.76%/9.41%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 9.2%  BND: 0.00  OBJ: cash 3.003bp/down 6.595bp/bnd 50.5  NAV: 1.00124:time:197s
+[2026-11-29 22:18:38]TrainEpoch:4/1000:Batch:90/188:loss:48.988996  CASH+: 3.134bp/日  FORCED: 0.256%(惩罚 0.026bp)  T0: 3.089bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.496%  DEV: 11.962%/17.558%  CASH: 20.11%/9.44%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 11.5%  BND: 0.00  OBJ: cash 3.108bp/down 6.817bp/bnd 52.1  NAV: 1.00155:time:178s
+[2026-11-29 22:18:56]TrainEpoch:4/1000:Batch:100/188:loss:51.091170  CASH+: 3.299bp/日  FORCED: 0.258%(惩罚 0.026bp)  T0: 3.251bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 47.539%  DEV: 12.227%/17.914%  CASH: 20.30%/9.46%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 13.4%  BND: 0.00  OBJ: cash 3.273bp/down 6.845bp/bnd 54.4  NAV: 1.00167:time:159s
+[2026-11-29 22:19:13]TrainEpoch:4/1000:Batch:110/188:loss:52.988406  CASH+: 3.410bp/日  FORCED: 0.260%(惩罚 0.026bp)  T0: 3.361bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 48.480%  DEV: 12.448%/18.221%  CASH: 20.42%/9.47%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 15.4%  BND: 0.00  OBJ: cash 3.384bp/down 6.833bp/bnd 56.4  NAV: 1.00195:time:141s
+[2026-11-29 22:19:31]TrainEpoch:4/1000:Batch:120/188:loss:55.205985  CASH+: 3.533bp/日  FORCED: 0.262%(惩罚 0.026bp)  T0: 3.484bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 49.306%  DEV: 12.683%/18.505%  CASH: 20.56%/9.48%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 17.6%  BND: 0.00  OBJ: cash 3.507bp/down 6.837bp/bnd 58.7  NAV: 1.00208:time:122s
+[2026-11-29 22:19:48]TrainEpoch:4/1000:Batch:130/188:loss:57.969434  CASH+: 3.654bp/日  FORCED: 0.264%(惩罚 0.027bp)  T0: 3.605bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 50.068%  DEV: 12.914%/18.760%  CASH: 20.67%/9.48%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 19.9%  BND: 0.00  OBJ: cash 3.628bp/down 6.823bp/bnd 61.6  NAV: 1.00224:time:104s
+[2026-11-29 22:20:06]TrainEpoch:4/1000:Batch:140/188:loss:61.161568  CASH+: 3.768bp/日  FORCED: 0.266%(惩罚 0.027bp)  T0: 3.717bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 50.786%  DEV: 13.129%/18.986%  CASH: 20.75%/9.46%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 22.0%  BND: 0.00  OBJ: cash 3.742bp/down 6.796bp/bnd 64.9  NAV: 1.00236:time:86s
+[2026-11-29 22:20:23]TrainEpoch:4/1000:Batch:150/188:loss:65.466087  CASH+: 3.876bp/日  FORCED: 0.267%(惩罚 0.027bp)  T0: 3.823bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 51.432%  DEV: 13.322%/19.188%  CASH: 20.78%/9.42%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 24.0%  BND: 0.00  OBJ: cash 3.849bp/down 6.731bp/bnd 69.3  NAV: 1.00262:time:68s
+[2026-11-29 22:20:41]TrainEpoch:4/1000:Batch:160/188:loss:69.178083  CASH+: 3.986bp/日  FORCED: 0.267%(惩罚 0.027bp)  T0: 3.931bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 52.013%  DEV: 13.486%/19.366%  CASH: 20.78%/9.37%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 25.8%  BND: 0.00  OBJ: cash 3.959bp/down 6.679bp/bnd 73.1  NAV: 1.00268:time:50s
+[2026-11-29 22:20:58]TrainEpoch:4/1000:Batch:170/188:loss:72.701118  CASH+: 4.075bp/日  FORCED: 0.270%(惩罚 0.027bp)  T0: 4.021bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 52.594%  DEV: 13.610%/19.525%  CASH: 20.75%/9.30%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 27.2%  BND: 0.00  OBJ: cash 4.047bp/down 6.593bp/bnd 76.7  NAV: 1.00270:time:32s
+[2026-11-29 22:21:16]TrainEpoch:4/1000:Batch:180/188:loss:75.894647  CASH+: 4.168bp/日  FORCED: 0.271%(惩罚 0.027bp)  T0: 4.115bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 53.103%  DEV: 13.719%/19.668%  CASH: 20.72%/9.21%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 28.5%  BND: 0.00  OBJ: cash 4.141bp/down 6.530bp/bnd 80  NAV: 1.00270:time:14s
+[建仓] 第0天无有效收盘价的股票 24/600（占 4.0%）：底仓置 0、占位价 1.0；累计 800 个 episode
+[2026-11-29 22:21:30]TrainEpoch:4/1000:Batch:188/188:loss:78.292702  CASH+: 4.246bp/日  FORCED: 0.272%(惩罚 0.027bp)  T0: 4.193bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 53.503%  DEV: 13.778%/19.766%  CASH: 20.64%/9.12%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 29.3%  BND: 0.00  OBJ: cash 4.219bp/down 6.451bp/bnd 82.4  NAV: 1.00271:time:0s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+
+验证集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=5)
+[2026-11-29 22:21:30]***验证集总Batch数:678,batchSize:3,总样本数:2034
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[2026-11-29 22:21:42]ValEpoch:4/1000:Batch:10/22:loss:159.967916  CASH+: 5.647bp/日  FORCED: 0.346%(惩罚 0.035bp)  T0: 5.596bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.855%  DEV: 13.964%/22.267%  CASH: 13.45%/4.39%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 42.6%  BND: 0.00  OBJ: cash 5.612bp/down 2.349bp/bnd 166  NAV: 1.01057:time:12s
+[2026-11-29 22:21:52]ValEpoch:4/1000:Batch:20/22:loss:162.231720  CASH+: 5.656bp/日  FORCED: 0.343%(惩罚 0.035bp)  T0: 5.605bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.815%  DEV: 13.992%/22.266%  CASH: 13.44%/4.35%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 42.8%  BND: 0.00  OBJ: cash 5.621bp/down 2.363bp/bnd 168  NAV: 1.01200:time:2s
+[2026-11-29 22:21:53]ValEpoch:4/1000:Batch:22/22:loss:161.556964  CASH+: 5.634bp/日  FORCED: 0.342%(惩罚 0.034bp)  T0: 5.583bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.823%  DEV: 13.991%/22.268%  CASH: 13.45%/4.37%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 42.8%  BND: 0.00  OBJ: cash 5.599bp/down 2.383bp/bnd 167  NAV: 1.01196:time:0s
+[2026-11-29 22:21:53]=====Save model to /Haowen/T0/Ex1_1_frame/pmdayV2/output/Ex1_1_s1_epoch4.pth=====
+[2026-11-29 22:21:53]MPE_Val:4/1000:loss:161.556964  CASH+: 5.634bp/日  FORCED: 0.342%(惩罚 0.034bp)  T0: 5.583bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.823%  DEV: 13.991%/22.268%  CASH: 13.45%/4.37%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 42.8%  BND: 0.00  OBJ: cash 5.599bp/down 2.383bp/bnd 167  NAV: 1.01196
+[MON] [2026-11-29 22:21:53] stage=Val ep=4 tot=1000 loss=161.556964 cash=5.599 down=2.383 downT=0.000 bnd=167.3 bndT=167.3 xcash=5.634 t0=5.583 carry=0.000 dev=0.000 tail=0.000 force=0.034 forcedV=0.3417% fee=0.0314% turn=62.82% devW=13.99% devMax=22.27% cashW=13.45% cashMin=4.37% gap=0.000% fail=0.00 short=0.0% out=42.8% bviol=0.00 blkB=0.00 blkS=0.00 nav=1.01196 lerr=1.18e-16 lr=5.000e-04 best=0 nobetter=3
+[2026-11-29 22:21:53]MPE_Train:4/1000:loss:78.292702  CASH+: 4.246bp/日  FORCED: 0.272%(惩罚 0.027bp)  T0: 4.193bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 53.503%  DEV: 13.778%/19.766%  CASH: 20.64%/9.12%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 29.3%  BND: 0.00  OBJ: cash 4.219bp/down 6.451bp/bnd 82.4  NAV: 1.00271
+[MON] [2026-11-29 22:21:53] stage=Train ep=4 tot=1000 loss=78.292702 cash=4.219 down=6.451 downT=0.000 bnd=82.4 bndT=82.4 xcash=4.246 t0=4.193 carry=0.000 dev=0.000 tail=0.000 force=0.027 forcedV=0.2716% fee=0.0268% turn=53.50% devW=13.78% devMax=19.77% cashW=20.64% cashMin=9.12% gap=0.000% fail=0.00 short=0.0% out=29.3% bviol=0.00 blkB=0.00 blkS=0.00 nav=1.00271 lerr=1.60e-16 lr=5.000e-04
+[MON] [2026-11-29 22:21:53] stage=Epoch ep=4/1000 trloss=78.292702 valoss=161.556964 best=0 bestloss=-0.852629 bestep=1 nobetter=3 trxcash=4.246 trturn=53.50% vaxcash=5.634 vat0=5.583 vadev=0.000 vatail=0.000 vaturn=62.82% vadevW=13.99% lr=5.000e-04 eptime=359s elapsed=0.40h
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+训练集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=1)
+[2026-11-29 22:21:53]***训练集总Batch数:5997,batchSize:3,总样本数:17991
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[2026-11-29 22:22:13]TrainEpoch:5/1000:Batch:10/188:loss:147.046050  CASH+: 6.432bp/日  FORCED: 0.273%(惩罚 0.027bp)  T0: 6.398bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.778%  DEV: 15.088%/22.054%  CASH: 17.34%/6.24%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 46.8%  BND: 0.00  OBJ: cash 6.405bp/down 3.928bp/bnd 153  NAV: 1.00285:time:321s
+[2026-11-29 22:22:31]TrainEpoch:5/1000:Batch:20/188:loss:142.293474  CASH+: 6.264bp/日  FORCED: 0.288%(惩罚 0.029bp)  T0: 6.217bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.121%  DEV: 15.363%/22.056%  CASH: 18.38%/6.79%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 48.9%  BND: 0.00  OBJ: cash 6.235bp/down 4.612bp/bnd 149  NAV: 1.00454:time:302s
+[2026-11-29 22:22:49]TrainEpoch:5/1000:Batch:30/188:loss:148.325244  CASH+: 6.132bp/日  FORCED: 0.289%(惩罚 0.029bp)  T0: 6.087bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.232%  DEV: 15.452%/22.061%  CASH: 18.37%/6.70%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 49.8%  BND: 0.00  OBJ: cash 6.103bp/down 4.569bp/bnd 154  NAV: 1.00358:time:282s
+[2026-11-29 22:23:07]TrainEpoch:5/1000:Batch:40/188:loss:150.320654  CASH+: 6.142bp/日  FORCED: 0.289%(惩罚 0.029bp)  T0: 6.092bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.422%  DEV: 15.507%/22.060%  CASH: 18.32%/6.56%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 50.3%  BND: 0.00  OBJ: cash 6.113bp/down 4.536bp/bnd 156  NAV: 1.00393:time:265s
+[2026-11-29 22:23:25]TrainEpoch:5/1000:Batch:50/188:loss:150.756587  CASH+: 6.135bp/日  FORCED: 0.288%(惩罚 0.029bp)  T0: 6.086bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.230%  DEV: 15.603%/22.066%  CASH: 18.64%/6.70%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 51.1%  BND: 0.00  OBJ: cash 6.106bp/down 4.620bp/bnd 157  NAV: 1.00379:time:247s
+[2026-11-29 22:23:42]TrainEpoch:5/1000:Batch:60/188:loss:150.992038  CASH+: 6.152bp/日  FORCED: 0.286%(惩罚 0.029bp)  T0: 6.102bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.154%  DEV: 15.625%/22.064%  CASH: 18.80%/6.76%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 51.1%  BND: 0.00  OBJ: cash 6.123bp/down 4.632bp/bnd 157  NAV: 1.00413:time:229s
+[2026-11-29 22:24:00]TrainEpoch:5/1000:Batch:70/188:loss:152.171444  CASH+: 6.212bp/日  FORCED: 0.286%(惩罚 0.029bp)  T0: 6.158bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.295%  DEV: 15.586%/22.066%  CASH: 18.66%/6.60%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 50.8%  BND: 0.00  OBJ: cash 6.183bp/down 4.554bp/bnd 158  NAV: 1.00465:time:210s
+[2026-11-29 22:24:18]TrainEpoch:5/1000:Batch:80/188:loss:153.149896  CASH+: 6.170bp/日  FORCED: 0.281%(惩罚 0.028bp)  T0: 6.116bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.439%  DEV: 15.526%/22.058%  CASH: 18.36%/6.42%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 50.3%  BND: 0.00  OBJ: cash 6.142bp/down 4.490bp/bnd 159  NAV: 1.00481:time:192s
+[2026-11-29 22:24:35]TrainEpoch:5/1000:Batch:90/188:loss:153.095999  CASH+: 6.138bp/日  FORCED: 0.279%(惩罚 0.028bp)  T0: 6.083bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.442%  DEV: 15.517%/22.052%  CASH: 18.27%/6.38%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 50.2%  BND: 0.00  OBJ: cash 6.110bp/down 4.474bp/bnd 159  NAV: 1.00459:time:174s
+[2026-11-29 22:24:53]TrainEpoch:5/1000:Batch:100/188:loss:155.454961  CASH+: 6.164bp/日  FORCED: 0.280%(惩罚 0.028bp)  T0: 6.109bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.334%  DEV: 15.551%/22.047%  CASH: 18.33%/6.35%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 50.5%  BND: 0.00  OBJ: cash 6.136bp/down 4.509bp/bnd 162  NAV: 1.00452:time:157s
+[2026-11-29 22:25:12]TrainEpoch:5/1000:Batch:110/188:loss:159.444831  CASH+: 6.180bp/日  FORCED: 0.281%(惩罚 0.028bp)  T0: 6.127bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.250%  DEV: 15.584%/22.039%  CASH: 18.24%/6.26%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 50.9%  BND: 0.00  OBJ: cash 6.152bp/down 4.515bp/bnd 166  NAV: 1.00457:time:139s
+[2026-11-29 22:25:30]TrainEpoch:5/1000:Batch:120/188:loss:164.848863  CASH+: 6.191bp/日  FORCED: 0.278%(惩罚 0.028bp)  T0: 6.137bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.403%  DEV: 15.538%/22.020%  CASH: 17.80%/5.98%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 50.6%  BND: 0.00  OBJ: cash 6.163bp/down 4.460bp/bnd 171  NAV: 1.00464:time:122s
+[2026-11-29 22:25:47]TrainEpoch:5/1000:Batch:130/188:loss:165.340400  CASH+: 6.171bp/日  FORCED: 0.278%(惩罚 0.028bp)  T0: 6.118bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.247%  DEV: 15.607%/22.029%  CASH: 17.99%/6.07%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 51.3%  BND: 0.00  OBJ: cash 6.143bp/down 4.520bp/bnd 171  NAV: 1.00454:time:104s
+[2026-11-29 22:26:05]TrainEpoch:5/1000:Batch:140/188:loss:164.884955  CASH+: 6.165bp/日  FORCED: 0.278%(惩罚 0.028bp)  T0: 6.111bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.126%  DEV: 15.655%/22.036%  CASH: 18.17%/6.18%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 51.6%  BND: 0.00  OBJ: cash 6.137bp/down 4.586bp/bnd 171  NAV: 1.00447:time:86s
+[2026-11-29 22:26:23]TrainEpoch:5/1000:Batch:150/188:loss:166.847424  CASH+: 6.166bp/日  FORCED: 0.276%(惩罚 0.028bp)  T0: 6.112bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 63.005%  DEV: 15.698%/22.043%  CASH: 18.32%/6.27%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 52.0%  BND: 0.00  OBJ: cash 6.138bp/down 4.609bp/bnd 173  NAV: 1.00440:time:68s
+[2026-11-29 22:26:42]TrainEpoch:5/1000:Batch:160/188:loss:171.511602  CASH+: 6.150bp/日  FORCED: 0.273%(惩罚 0.027bp)  T0: 6.095bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.958%  DEV: 15.718%/22.049%  CASH: 18.38%/6.32%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 52.1%  BND: 0.00  OBJ: cash 6.123bp/down 4.616bp/bnd 178  NAV: 1.00453:time:50s
+[2026-11-29 22:27:00]TrainEpoch:5/1000:Batch:170/188:loss:183.190000  CASH+: 6.107bp/日  FORCED: 0.272%(惩罚 0.027bp)  T0: 6.052bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.910%  DEV: 15.722%/22.052%  CASH: 18.16%/6.19%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 52.3%  BND: 0.00  OBJ: cash 6.080bp/down 4.579bp/bnd 189  NAV: 1.00455:time:32s
+[建仓] 第0天无有效收盘价的股票 30/600（占 5.0%）：底仓置 0、占位价 1.0；累计 1000 个 episode
+[2026-11-29 22:27:18]TrainEpoch:5/1000:Batch:180/188:loss:186.594608  CASH+: 6.088bp/日  FORCED: 0.271%(惩罚 0.027bp)  T0: 6.034bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.780%  DEV: 15.755%/22.060%  CASH: 18.31%/6.28%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 52.7%  BND: 0.00  OBJ: cash 6.061bp/down 4.630bp/bnd 193  NAV: 1.00453:time:14s
+[2026-11-29 22:27:32]TrainEpoch:5/1000:Batch:188/188:loss:188.417535  CASH+: 6.076bp/日  FORCED: 0.271%(惩罚 0.027bp)  T0: 6.020bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.686%  DEV: 15.776%/22.068%  CASH: 18.40%/6.33%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 52.9%  BND: 0.00  OBJ: cash 6.048bp/down 4.698bp/bnd 195  NAV: 1.00449:time:0s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+验证集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=5)
+[2026-11-29 22:27:33]***验证集总Batch数:678,batchSize:3,总样本数:2034
+[2026-11-29 22:27:45]ValEpoch:5/1000:Batch:10/22:loss:178.527499  CASH+: 3.349bp/日  FORCED: 0.285%(惩罚 0.029bp)  T0: 3.286bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 55.239%  DEV: 15.996%/22.526%  CASH: 22.26%/9.47%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 54.3%  BND: 0.00  OBJ: cash 3.320bp/down 6.563bp/bnd 182  NAV: 1.01195:time:13s
+[2026-11-29 22:27:55]ValEpoch:5/1000:Batch:20/22:loss:178.602535  CASH+: 3.471bp/日  FORCED: 0.286%(惩罚 0.029bp)  T0: 3.413bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 55.210%  DEV: 15.989%/22.523%  CASH: 22.30%/9.47%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 54.3%  BND: 0.00  OBJ: cash 3.442bp/down 6.510bp/bnd 182  NAV: 1.01062:time:2s
+[2026-11-29 22:27:57]ValEpoch:5/1000:Batch:22/22:loss:178.557775  CASH+: 3.473bp/日  FORCED: 0.284%(惩罚 0.029bp)  T0: 3.416bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 55.198%  DEV: 15.996%/22.523%  CASH: 22.32%/9.48%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 54.3%  BND: 0.00  OBJ: cash 3.444bp/down 6.498bp/bnd 182  NAV: 1.01025:time:0s
+[2026-11-29 22:27:57]=====Save model to /Haowen/T0/Ex1_1_frame/pmdayV2/output/Ex1_1_s1_epoch5.pth=====
+[2026-11-29 22:27:57]MPE_Val:5/1000:loss:178.557775  CASH+: 3.473bp/日  FORCED: 0.284%(惩罚 0.029bp)  T0: 3.416bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 55.198%  DEV: 15.996%/22.523%  CASH: 22.32%/9.48%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 54.3%  BND: 0.00  OBJ: cash 3.444bp/down 6.498bp/bnd 182  NAV: 1.01025
+[MON] [2026-11-29 22:27:57] stage=Val ep=5 tot=1000 loss=178.557775 cash=3.444 down=6.498 downT=0.000 bnd=181.7 bndT=181.7 xcash=3.473 t0=3.416 carry=0.000 dev=0.000 tail=0.000 force=0.029 forcedV=0.2842% fee=0.0276% turn=55.20% devW=16.00% devMax=22.52% cashW=22.32% cashMin=9.48% gap=0.000% fail=0.00 short=0.0% out=54.3% bviol=0.00 blkB=0.01 blkS=0.00 nav=1.01025 lerr=1.69e-16 lr=5.000e-04 best=0 nobetter=4
+[2026-11-29 22:27:57]MPE_Train:5/1000:loss:188.417535  CASH+: 6.076bp/日  FORCED: 0.271%(惩罚 0.027bp)  T0: 6.020bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.686%  DEV: 15.776%/22.068%  CASH: 18.40%/6.33%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 52.9%  BND: 0.00  OBJ: cash 6.048bp/down 4.698bp/bnd 195  NAV: 1.00449
+[MON] [2026-11-29 22:27:57] stage=Train ep=5 tot=1000 loss=188.417535 cash=6.048 down=4.698 downT=0.000 bnd=194.5 bndT=194.5 xcash=6.076 t0=6.020 carry=0.000 dev=0.000 tail=0.000 force=0.027 forcedV=0.2714% fee=0.0313% turn=62.69% devW=15.78% devMax=22.07% cashW=18.40% cashMin=6.33% gap=0.000% fail=0.00 short=0.0% out=52.9% bviol=0.00 blkB=0.00 blkS=0.00 nav=1.00449 lerr=1.52e-16 lr=5.000e-04
+[MON] [2026-11-29 22:27:57] stage=Epoch ep=5/1000 trloss=188.417535 valoss=178.557775 best=0 bestloss=-0.852629 bestep=1 nobetter=4 trxcash=6.076 trturn=62.69% vaxcash=3.473 vat0=3.416 vadev=0.000 vatail=0.000 vaturn=55.20% vadevW=16.00% lr=5.000e-04 eptime=363s elapsed=0.50h
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+训练集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=1)
+[2026-11-29 22:27:57]***训练集总Batch数:5997,batchSize:3,总样本数:17991
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[2026-11-29 22:28:18]TrainEpoch:6/1000:Batch:10/188:loss:202.044761  CASH+: 5.511bp/日  FORCED: 0.246%(惩罚 0.025bp)  T0: 5.459bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 61.770%  DEV: 15.601%/22.258%  CASH: 19.44%/7.19%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 52.9%  BND: 0.00  OBJ: cash 5.487bp/down 5.055bp/bnd 208  NAV: 1.00339:time:328s
+[2026-11-29 22:28:36]TrainEpoch:6/1000:Batch:20/188:loss:200.965317  CASH+: 5.937bp/日  FORCED: 0.253%(惩罚 0.025bp)  T0: 5.877bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.281%  DEV: 15.209%/22.234%  CASH: 18.80%/6.94%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 49.5%  BND: 0.00  OBJ: cash 5.912bp/down 4.703bp/bnd 207  NAV: 1.00388:time:313s
+[2026-11-29 22:28:55]TrainEpoch:6/1000:Batch:30/188:loss:194.073401  CASH+: 6.198bp/日  FORCED: 0.251%(惩罚 0.025bp)  T0: 6.138bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.237%  DEV: 15.096%/22.216%  CASH: 18.83%/6.92%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 48.3%  BND: 0.00  OBJ: cash 6.173bp/down 4.548bp/bnd 200  NAV: 1.00380:time:292s
+[2026-11-29 22:29:12]TrainEpoch:6/1000:Batch:40/188:loss:193.922719  CASH+: 6.167bp/日  FORCED: 0.255%(惩罚 0.025bp)  T0: 6.116bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.167%  DEV: 15.109%/22.206%  CASH: 18.91%/6.95%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.9%  BND: 0.00  OBJ: cash 6.141bp/down 4.509bp/bnd 200  NAV: 1.00361:time:271s
+[2026-11-29 22:29:31]TrainEpoch:6/1000:Batch:50/188:loss:198.236734  CASH+: 6.260bp/日  FORCED: 0.253%(惩罚 0.025bp)  T0: 6.210bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.412%  DEV: 15.035%/22.181%  CASH: 18.52%/6.70%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.1%  BND: 0.00  OBJ: cash 6.235bp/down 4.364bp/bnd 204  NAV: 1.00415:time:253s
+[2026-11-29 22:29:48]TrainEpoch:6/1000:Batch:60/188:loss:198.166651  CASH+: 6.258bp/日  FORCED: 0.250%(惩罚 0.025bp)  T0: 6.208bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.452%  DEV: 15.035%/22.166%  CASH: 18.49%/6.70%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 46.9%  BND: 0.00  OBJ: cash 6.233bp/down 4.304bp/bnd 204  NAV: 1.00396:time:233s
+[2026-11-29 22:30:06]TrainEpoch:6/1000:Batch:70/188:loss:196.034279  CASH+: 6.304bp/日  FORCED: 0.248%(惩罚 0.025bp)  T0: 6.256bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.472%  DEV: 15.050%/22.157%  CASH: 18.54%/6.73%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 46.9%  BND: 0.00  OBJ: cash 6.279bp/down 4.291bp/bnd 202  NAV: 1.00367:time:215s
+[2026-11-29 22:30:25]TrainEpoch:6/1000:Batch:80/188:loss:199.172122  CASH+: 6.372bp/日  FORCED: 0.245%(惩罚 0.024bp)  T0: 6.324bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.589%  DEV: 15.044%/22.145%  CASH: 18.37%/6.63%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 46.7%  BND: 0.00  OBJ: cash 6.348bp/down 4.166bp/bnd 206  NAV: 1.00392:time:197s
+[2026-11-29 22:30:43]TrainEpoch:6/1000:Batch:90/188:loss:197.889153  CASH+: 6.306bp/日  FORCED: 0.244%(惩罚 0.024bp)  T0: 6.259bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.580%  DEV: 15.067%/22.141%  CASH: 18.39%/6.67%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 46.8%  BND: 0.00  OBJ: cash 6.282bp/down 4.153bp/bnd 204  NAV: 1.00400:time:179s
+[2026-11-29 22:31:01]TrainEpoch:6/1000:Batch:100/188:loss:201.502121  CASH+: 6.311bp/日  FORCED: 0.241%(惩罚 0.024bp)  T0: 6.265bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.539%  DEV: 15.099%/22.133%  CASH: 18.40%/6.67%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.0%  BND: 0.00  OBJ: cash 6.287bp/down 4.144bp/bnd 208  NAV: 1.00427:time:160s
+[2026-11-29 22:31:20]TrainEpoch:6/1000:Batch:110/188:loss:203.338323  CASH+: 6.364bp/日  FORCED: 0.240%(惩罚 0.024bp)  T0: 6.318bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.579%  DEV: 15.110%/22.129%  CASH: 18.38%/6.65%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.0%  BND: 0.00  OBJ: cash 6.340bp/down 4.098bp/bnd 210  NAV: 1.00445:time:142s
+[2026-11-29 22:31:39]TrainEpoch:6/1000:Batch:120/188:loss:207.034101  CASH+: 6.390bp/日  FORCED: 0.238%(惩罚 0.024bp)  T0: 6.343bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.475%  DEV: 15.166%/22.128%  CASH: 18.47%/6.67%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.3%  BND: 0.00  OBJ: cash 6.366bp/down 4.113bp/bnd 213  NAV: 1.00449:time:124s
+[2026-11-29 22:31:58]TrainEpoch:6/1000:Batch:130/188:loss:218.481984  CASH+: 6.333bp/日  FORCED: 0.235%(惩罚 0.024bp)  T0: 6.285bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.409%  DEV: 15.206%/22.127%  CASH: 18.36%/6.57%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.7%  BND: 0.00  OBJ: cash 6.310bp/down 4.183bp/bnd 225  NAV: 1.00469:time:106s
+[2026-11-29 22:32:16]TrainEpoch:6/1000:Batch:140/188:loss:221.508903  CASH+: 6.243bp/日  FORCED: 0.235%(惩罚 0.024bp)  T0: 6.197bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.088%  DEV: 15.309%/22.135%  CASH: 18.50%/6.62%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 48.8%  BND: 0.00  OBJ: cash 6.220bp/down 4.362bp/bnd 228  NAV: 1.00449:time:88s
+[2026-11-29 22:32:33]TrainEpoch:6/1000:Batch:150/188:loss:223.775127  CASH+: 6.200bp/日  FORCED: 0.236%(惩罚 0.024bp)  T0: 6.153bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.114%  DEV: 15.332%/22.141%  CASH: 18.40%/6.58%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 49.0%  BND: 0.00  OBJ: cash 6.177bp/down 4.348bp/bnd 230  NAV: 1.00460:time:69s
+[2026-11-29 22:32:52]TrainEpoch:6/1000:Batch:160/188:loss:369.149762  CASH+: 5.903bp/日  FORCED: 0.234%(惩罚 0.023bp)  T0: 5.860bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 60.802%  DEV: 15.221%/21.931%  CASH: 17.38%/6.17%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 50.9%  BND: 0.00  OBJ: cash 5.880bp/down 4.586bp/bnd 375  NAV: 1.00431:time:51s
+[2026-11-29 22:33:10]TrainEpoch:6/1000:Batch:170/188:loss:479.602405  CASH+: 5.568bp/日  FORCED: 0.230%(惩罚 0.023bp)  T0: 5.529bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 59.081%  DEV: 15.000%/21.596%  CASH: 16.44%/5.81%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 53.0%  BND: 0.00  OBJ: cash 5.545bp/down 4.844bp/bnd 485  NAV: 1.00408:time:33s
+[建仓] 第0天无有效收盘价的股票 60/600（占 10.0%）：底仓置 0、占位价 1.0；累计 1200 个 episode
+[2026-11-29 22:33:28]TrainEpoch:6/1000:Batch:180/188:loss:574.459308  CASH+: 5.230bp/日  FORCED: 0.226%(惩罚 0.022bp)  T0: 5.196bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 57.301%  DEV: 14.738%/21.203%  CASH: 15.59%/5.48%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 55.1%  BND: 0.00  OBJ: cash 5.207bp/down 5.104bp/bnd 580  NAV: 1.00370:time:15s
+[2026-11-29 22:33:42]TrainEpoch:6/1000:Batch:188/188:loss:606.758956  CASH+: 5.004bp/日  FORCED: 0.224%(惩罚 0.022bp)  T0: 4.972bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 56.469%  DEV: 14.665%/21.086%  CASH: 15.01%/5.26%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 56.5%  BND: 0.00  OBJ: cash 4.982bp/down 5.280bp/bnd 611  NAV: 1.00344:time:0s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+
+验证集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=5)
+[2026-11-29 22:33:43]***验证集总Batch数:678,batchSize:3,总样本数:2034
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[2026-11-29 22:33:55]ValEpoch:6/1000:Batch:10/22:loss:1220.139051  CASH+: 0.438bp/日  FORCED: 0.163%(惩罚 0.016bp)  T0: 0.452bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 35.589%  DEV: 12.949%/17.951%  CASH: 1.25%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 92.7%  BND: 0.00  OBJ: cash 0.422bp/down 6.229bp/bnd 1.22e+03  NAV: 1.00789:time:12s
+[2026-11-29 22:34:05]ValEpoch:6/1000:Batch:20/22:loss:1221.320496  CASH+: 0.387bp/日  FORCED: 0.169%(惩罚 0.017bp)  T0: 0.405bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 35.574%  DEV: 12.947%/17.935%  CASH: 1.25%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 92.7%  BND: 0.00  OBJ: cash 0.370bp/down 6.357bp/bnd 1.22e+03  NAV: 1.00679:time:2s
+[2026-11-29 22:34:07]ValEpoch:6/1000:Batch:22/22:loss:1221.994382  CASH+: 0.384bp/日  FORCED: 0.168%(惩罚 0.017bp)  T0: 0.402bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 35.606%  DEV: 12.956%/17.943%  CASH: 1.25%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 92.7%  BND: 0.00  OBJ: cash 0.367bp/down 6.330bp/bnd 1.22e+03  NAV: 1.00689:time:0s
+[2026-11-29 22:34:07]=====Save model to /Haowen/T0/Ex1_1_frame/pmdayV2/output/Ex1_1_s1_epoch6.pth=====
+[2026-11-29 22:34:07]MPE_Val:6/1000:loss:1221.994382  CASH+: 0.384bp/日  FORCED: 0.168%(惩罚 0.017bp)  T0: 0.402bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 35.606%  DEV: 12.956%/17.943%  CASH: 1.25%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 92.7%  BND: 0.00  OBJ: cash 0.367bp/down 6.330bp/bnd 1.22e+03  NAV: 1.00689
+[MON] [2026-11-29 22:34:07] stage=Val ep=6 tot=1000 loss=1221.994382 cash=0.367 down=6.330 downT=0.000 bnd=1223 bndT=1223 xcash=0.384 t0=0.402 carry=0.000 dev=0.000 tail=0.000 force=0.017 forcedV=0.1677% fee=0.0178% turn=35.61% devW=12.96% devMax=17.94% cashW=1.25% cashMin=0.00% gap=0.000% fail=0.00 short=0.0% out=92.7% bviol=0.00 blkB=0.01 blkS=0.00 nav=1.00689 lerr=5.91e-17 lr=5.000e-04 best=0 nobetter=5
+[2026-11-29 22:34:07]MPE_Train:6/1000:loss:606.758956  CASH+: 5.004bp/日  FORCED: 0.224%(惩罚 0.022bp)  T0: 4.972bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 56.469%  DEV: 14.665%/21.086%  CASH: 15.01%/5.26%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 56.5%  BND: 0.00  OBJ: cash 4.982bp/down 5.280bp/bnd 611  NAV: 1.00344
+[MON] [2026-11-29 22:34:07] stage=Train ep=6 tot=1000 loss=606.758956 cash=4.982 down=5.280 downT=0.000 bnd=610.6 bndT=610.6 xcash=5.004 t0=4.972 carry=0.000 dev=0.000 tail=0.000 force=0.022 forcedV=0.2240% fee=0.0282% turn=56.47% devW=14.66% devMax=21.09% cashW=15.01% cashMin=5.26% gap=0.000% fail=0.00 short=0.0% out=56.5% bviol=0.00 blkB=0.00 blkS=0.00 nav=1.00344 lerr=1.33e-16 lr=5.000e-04
+[MON] [2026-11-29 22:34:07] stage=Epoch ep=6/1000 trloss=606.758956 valoss=1221.994382 best=0 bestloss=-0.852629 bestep=1 nobetter=5 trxcash=5.004 trturn=56.47% vaxcash=0.384 vat0=0.402 vadev=0.000 vatail=0.000 vaturn=35.61% vadevW=12.96% lr=5.000e-04 eptime=369s elapsed=0.61h
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+训练集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=1)
+[2026-11-29 22:34:07]***训练集总Batch数:5997,batchSize:3,总样本数:17991
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[2026-11-29 22:34:28]TrainEpoch:7/1000:Batch:10/188:loss:1449.391295  CASH+: -0.553bp/日  FORCED: 0.153%(惩罚 0.015bp)  T0: -0.531bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 36.204%  DEV: 12.749%/18.010%  CASH: 1.26%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 87.7%  BND: 0.00  OBJ: cash -0.568bp/down 9.332bp/bnd 1.45e+03  NAV: 0.99718:time:330s
+[2026-11-29 22:34:47]TrainEpoch:7/1000:Batch:20/188:loss:1757.678951  CASH+: -0.638bp/日  FORCED: 0.135%(惩罚 0.013bp)  T0: -0.619bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 32.766%  DEV: 11.769%/16.597%  CASH: 1.25%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 87.6%  BND: 0.00  OBJ: cash -0.651bp/down 9.276bp/bnd 1.76e+03  NAV: 0.99736:time:313s
+[2026-11-29 22:35:05]TrainEpoch:7/1000:Batch:30/188:loss:1363.993525  CASH+: -0.571bp/日  FORCED: 0.141%(惩罚 0.014bp)  T0: -0.554bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 31.187%  DEV: 11.442%/15.867%  CASH: 1.25%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 87.8%  BND: 0.00  OBJ: cash -0.584bp/down 9.251bp/bnd 1.36e+03  NAV: 0.99758:time:292s
+[2026-11-29 22:35:24]TrainEpoch:7/1000:Batch:40/188:loss:1036.716971  CASH+: -0.544bp/日  FORCED: 0.149%(惩罚 0.014bp)  T0: -0.529bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 30.237%  DEV: 11.438%/15.587%  CASH: 1.28%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 88.4%  BND: 0.00  OBJ: cash -0.558bp/down 9.270bp/bnd 1.04e+03  NAV: 0.99695:time:277s
+[2026-11-29 22:35:43]TrainEpoch:7/1000:Batch:50/188:loss:829.659319  CASH+: -0.384bp/日  FORCED: 0.163%(惩罚 0.016bp)  T0: -0.372bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 33.827%  DEV: 11.720%/15.909%  CASH: 3.20%/0.03%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 81.7%  BND: 0.00  OBJ: cash -0.400bp/down 9.372bp/bnd 829  NAV: 0.99749:time:259s
+[2026-11-29 22:36:03]TrainEpoch:7/1000:Batch:60/188:loss:695.144695  CASH+: -0.190bp/日  FORCED: 0.193%(惩罚 0.019bp)  T0: -0.185bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 37.258%  DEV: 12.758%/16.944%  CASH: 7.10%/1.05%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 80.0%  BND: 0.00  OBJ: cash -0.209bp/down 10.230bp/bnd 695  NAV: 0.99770:time:242s
+[2026-11-29 22:36:22]TrainEpoch:7/1000:Batch:70/188:loss:603.157303  CASH+: 0.140bp/日  FORCED: 0.200%(惩罚 0.020bp)  T0: 0.139bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 39.051%  DEV: 12.862%/17.405%  CASH: 9.26%/2.17%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 72.4%  BND: 0.00  OBJ: cash 0.120bp/down 10.029bp/bnd 603  NAV: 0.99829:time:223s
+[2026-11-29 22:36:40]TrainEpoch:7/1000:Batch:80/188:loss:534.954931  CASH+: 0.511bp/日  FORCED: 0.198%(惩罚 0.019bp)  T0: 0.509bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 40.104%  DEV: 12.339%/17.535%  CASH: 10.04%/2.84%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 64.5%  BND: 0.00  OBJ: cash 0.492bp/down 9.156bp/bnd 535  NAV: 0.99850:time:204s
+[2026-11-29 22:36:59]TrainEpoch:7/1000:Batch:90/188:loss:481.703469  CASH+: 0.882bp/日  FORCED: 0.201%(惩罚 0.020bp)  T0: 0.876bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 40.937%  DEV: 12.256%/17.631%  CASH: 11.03%/3.37%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 58.9%  BND: 0.00  OBJ: cash 0.863bp/down 8.693bp/bnd 483  NAV: 0.99907:time:185s
+[2026-11-29 22:37:18]TrainEpoch:7/1000:Batch:100/188:loss:441.009372  CASH+: 1.235bp/日  FORCED: 0.202%(惩罚 0.020bp)  T0: 1.226bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.737%  DEV: 12.275%/17.731%  CASH: 11.82%/3.69%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 54.6%  BND: 0.00  OBJ: cash 1.215bp/down 8.275bp/bnd 442  NAV: 0.99928:time:166s
+[2026-11-29 22:37:37]TrainEpoch:7/1000:Batch:110/188:loss:408.272269  CASH+: 1.528bp/日  FORCED: 0.203%(惩罚 0.020bp)  T0: 1.514bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 42.511%  DEV: 12.406%/17.880%  CASH: 12.54%/4.07%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 51.7%  BND: 0.00  OBJ: cash 1.508bp/down 7.985bp/bnd 410  NAV: 0.99979:time:147s
+[2026-11-29 22:37:56]TrainEpoch:7/1000:Batch:120/188:loss:383.106122  CASH+: 1.828bp/日  FORCED: 0.205%(惩罚 0.020bp)  T0: 1.811bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 43.402%  DEV: 12.581%/18.075%  CASH: 13.15%/4.39%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 49.6%  BND: 0.00  OBJ: cash 1.808bp/down 7.713bp/bnd 385  NAV: 1.00002:time:128s
+[2026-11-29 22:38:14]TrainEpoch:7/1000:Batch:130/188:loss:364.257146  CASH+: 2.088bp/日  FORCED: 0.209%(惩罚 0.021bp)  T0: 2.070bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 44.260%  DEV: 12.836%/18.263%  CASH: 13.87%/4.61%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 48.8%  BND: 0.00  OBJ: cash 2.067bp/down 7.656bp/bnd 366  NAV: 1.00024:time:109s
+[2026-11-29 22:38:32]TrainEpoch:7/1000:Batch:140/188:loss:346.866089  CASH+: 2.296bp/日  FORCED: 0.212%(惩罚 0.021bp)  T0: 2.275bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 44.951%  DEV: 13.108%/18.456%  CASH: 14.60%/4.86%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 48.7%  BND: 0.00  OBJ: cash 2.275bp/down 7.714bp/bnd 349  NAV: 1.00046:time:90s
+[2026-11-29 22:38:50]TrainEpoch:7/1000:Batch:150/188:loss:331.616163  CASH+: 2.509bp/日  FORCED: 0.213%(惩罚 0.021bp)  T0: 2.486bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 45.566%  DEV: 13.300%/18.635%  CASH: 15.14%/5.08%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 48.3%  BND: 0.00  OBJ: cash 2.488bp/down 7.645bp/bnd 334  NAV: 1.00082:time:71s
+[2026-11-29 22:39:08]TrainEpoch:7/1000:Batch:160/188:loss:318.398950  CASH+: 2.727bp/日  FORCED: 0.214%(惩罚 0.021bp)  T0: 2.703bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.182%  DEV: 13.444%/18.792%  CASH: 15.57%/5.27%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.8%  BND: 0.00  OBJ: cash 2.706bp/down 7.528bp/bnd 321  NAV: 1.00095:time:52s
+[建仓] 第0天无有效收盘价的股票 29/600（占 4.8%）：底仓置 0、占位价 1.0；累计 1400 个 episode
+[2026-11-29 22:39:26]TrainEpoch:7/1000:Batch:170/188:loss:306.953772  CASH+: 2.901bp/日  FORCED: 0.216%(惩罚 0.021bp)  T0: 2.874bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.744%  DEV: 13.593%/18.944%  CASH: 15.98%/5.45%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.5%  BND: 0.00  OBJ: cash 2.879bp/down 7.435bp/bnd 310  NAV: 1.00124:time:34s
+[2026-11-29 22:39:44]TrainEpoch:7/1000:Batch:180/188:loss:297.206083  CASH+: 3.078bp/日  FORCED: 0.217%(惩罚 0.022bp)  T0: 3.050bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 47.300%  DEV: 13.720%/19.084%  CASH: 16.32%/5.60%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.4%  BND: 0.00  OBJ: cash 3.056bp/down 7.334bp/bnd 300  NAV: 1.00140:time:15s
+[2026-11-29 22:39:58]TrainEpoch:7/1000:Batch:188/188:loss:290.135928  CASH+: 3.191bp/日  FORCED: 0.217%(惩罚 0.022bp)  T0: 3.161bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 47.708%  DEV: 13.807%/19.186%  CASH: 16.55%/5.70%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.3%  BND: 0.00  OBJ: cash 3.169bp/down 7.263bp/bnd 293  NAV: 1.00156:time:0s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+验证集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=5)
+[2026-11-29 22:39:59]***验证集总Batch数:678,batchSize:3,总样本数:2034
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[2026-11-29 22:40:10]ValEpoch:7/1000:Batch:10/22:loss:225.791449  CASH+: 5.060bp/日  FORCED: 0.219%(惩罚 0.022bp)  T0: 5.008bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 55.916%  DEV: 13.974%/21.263%  CASH: 19.02%/5.53%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 28.8%  BND: 0.00  OBJ: cash 5.037bp/down 3.025bp/bnd 231  NAV: 1.01177:time:12s
+[2026-11-29 22:40:20]ValEpoch:7/1000:Batch:20/22:loss:224.210596  CASH+: 5.150bp/日  FORCED: 0.224%(惩罚 0.023bp)  T0: 5.097bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 55.808%  DEV: 13.992%/21.273%  CASH: 19.08%/5.82%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 29.0%  BND: 0.00  OBJ: cash 5.127bp/down 2.962bp/bnd 229  NAV: 1.01184:time:2s
+[2026-11-29 22:40:22]ValEpoch:7/1000:Batch:22/22:loss:224.671233  CASH+: 5.178bp/日  FORCED: 0.226%(惩罚 0.023bp)  T0: 5.127bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 55.808%  DEV: 13.988%/21.265%  CASH: 19.07%/5.81%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 29.0%  BND: 0.00  OBJ: cash 5.155bp/down 2.968bp/bnd 230  NAV: 1.01143:time:0s
+[2026-11-29 22:40:22]=====Save model to /Haowen/T0/Ex1_1_frame/pmdayV2/output/Ex1_1_s1_epoch7.pth=====
+[2026-11-29 22:40:22]MPE_Val:7/1000:loss:224.671233  CASH+: 5.178bp/日  FORCED: 0.226%(惩罚 0.023bp)  T0: 5.127bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 55.808%  DEV: 13.988%/21.265%  CASH: 19.07%/5.81%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 29.0%  BND: 0.00  OBJ: cash 5.155bp/down 2.968bp/bnd 230  NAV: 1.01143
+[MON] [2026-11-29 22:40:22] stage=Val ep=7 tot=1000 loss=224.671233 cash=5.155 down=2.968 downT=0.000 bnd=229.9 bndT=229.9 xcash=5.178 t0=5.127 carry=0.000 dev=0.000 tail=0.000 force=0.023 forcedV=0.2257% fee=0.0279% turn=55.81% devW=13.99% devMax=21.27% cashW=19.07% cashMin=5.81% gap=0.000% fail=0.00 short=0.0% out=29.0% bviol=0.00 blkB=0.00 blkS=0.00 nav=1.01143 lerr=1.49e-16 lr=5.000e-04 best=0 nobetter=6
+[2026-11-29 22:40:22]MPE_Train:7/1000:loss:290.135928  CASH+: 3.191bp/日  FORCED: 0.217%(惩罚 0.022bp)  T0: 3.161bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 47.708%  DEV: 13.807%/19.186%  CASH: 16.55%/5.70%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.3%  BND: 0.00  OBJ: cash 3.169bp/down 7.263bp/bnd 293  NAV: 1.00156
+[MON] [2026-11-29 22:40:22] stage=Train ep=7 tot=1000 loss=290.135928 cash=3.169 down=7.263 downT=0.000 bnd=293.5 bndT=293.5 xcash=3.191 t0=3.161 carry=0.000 dev=0.000 tail=0.000 force=0.022 forcedV=0.2171% fee=0.0239% turn=47.71% devW=13.81% devMax=19.19% cashW=16.55% cashMin=5.70% gap=0.000% fail=0.00 short=0.0% out=47.3% bviol=0.00 blkB=0.00 blkS=0.00 nav=1.00156 lerr=1.35e-16 lr=5.000e-04
+[MON] [2026-11-29 22:40:22] stage=Epoch ep=7/1000 trloss=290.135928 valoss=224.671233 best=0 bestloss=-0.852629 bestep=1 nobetter=6 trxcash=3.191 trturn=47.71% vaxcash=5.178 vat0=5.127 vadev=0.000 vatail=0.000 vaturn=55.81% vadevW=13.99% lr=5.000e-04 eptime=374s elapsed=0.71h
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.08s
+训练集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=1)
+[2026-11-29 22:40:22]***训练集总Batch数:5997,batchSize:3,总样本数:17991
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[2026-11-29 22:40:43]TrainEpoch:8/1000:Batch:10/188:loss:146.548667  CASH+: 6.431bp/日  FORCED: 0.215%(惩罚 0.022bp)  T0: 6.370bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 58.334%  DEV: 15.795%/21.673%  CASH: 21.43%/7.97%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 45.7%  BND: 0.00  OBJ: cash 6.409bp/down 5.020bp/bnd 153  NAV: 1.00382:time:337s
+[2026-11-29 22:41:02]TrainEpoch:8/1000:Batch:20/188:loss:147.790940  CASH+: 6.355bp/日  FORCED: 0.219%(惩罚 0.022bp)  T0: 6.304bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 58.744%  DEV: 15.764%/21.706%  CASH: 21.18%/7.87%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 45.8%  BND: 0.00  OBJ: cash 6.334bp/down 4.763bp/bnd 154  NAV: 1.00484:time:318s
+[2026-11-29 22:41:20]TrainEpoch:8/1000:Batch:30/188:loss:151.869745  CASH+: 6.414bp/日  FORCED: 0.221%(惩罚 0.022bp)  T0: 6.365bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 59.273%  DEV: 15.735%/21.723%  CASH: 20.88%/7.78%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 46.0%  BND: 0.00  OBJ: cash 6.392bp/down 4.536bp/bnd 158  NAV: 1.00457:time:294s
+[2026-11-29 22:41:39]TrainEpoch:8/1000:Batch:40/188:loss:149.216368  CASH+: 6.409bp/日  FORCED: 0.222%(惩罚 0.022bp)  T0: 6.362bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 59.249%  DEV: 15.823%/21.758%  CASH: 20.93%/7.86%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 47.2%  BND: 0.00  OBJ: cash 6.387bp/down 4.580bp/bnd 156  NAV: 1.00427:time:275s
+[2026-11-29 22:41:57]TrainEpoch:8/1000:Batch:50/188:loss:153.146904  CASH+: 6.468bp/日  FORCED: 0.221%(惩罚 0.022bp)  T0: 6.420bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 59.447%  DEV: 15.877%/21.781%  CASH: 20.87%/7.78%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 48.0%  BND: 0.00  OBJ: cash 6.446bp/down 4.544bp/bnd 160  NAV: 1.00415:time:257s
+[2026-11-29 22:42:16]TrainEpoch:8/1000:Batch:60/188:loss:159.984794  CASH+: 6.517bp/日  FORCED: 0.219%(惩罚 0.022bp)  T0: 6.467bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 59.931%  DEV: 15.872%/21.779%  CASH: 20.59%/7.58%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 48.3%  BND: 0.00  OBJ: cash 6.495bp/down 4.380bp/bnd 166  NAV: 1.00464:time:238s
+[2026-11-29 22:42:34]TrainEpoch:8/1000:Batch:70/188:loss:162.515785  CASH+: 6.536bp/日  FORCED: 0.219%(惩罚 0.022bp)  T0: 6.483bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 60.237%  DEV: 15.879%/21.788%  CASH: 20.37%/7.49%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 48.6%  BND: 0.00  OBJ: cash 6.514bp/down 4.272bp/bnd 169  NAV: 1.00502:time:219s
+[2026-11-29 22:42:52]TrainEpoch:8/1000:Batch:80/188:loss:163.776799  CASH+: 6.603bp/日  FORCED: 0.221%(惩罚 0.022bp)  T0: 6.552bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 60.400%  DEV: 15.907%/21.804%  CASH: 20.28%/7.46%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 49.2%  BND: 0.00  OBJ: cash 6.581bp/down 4.182bp/bnd 170  NAV: 1.00470:time:200s
+[2026-11-29 22:43:10]TrainEpoch:8/1000:Batch:90/188:loss:166.374682  CASH+: 6.657bp/日  FORCED: 0.220%(惩罚 0.022bp)  T0: 6.602bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 60.559%  DEV: 15.938%/21.815%  CASH: 20.20%/7.40%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 49.7%  BND: 0.00  OBJ: cash 6.635bp/down 4.119bp/bnd 173  NAV: 1.00515:time:181s
+[2026-11-29 22:43:28]TrainEpoch:8/1000:Batch:100/188:loss:167.639618  CASH+: 6.698bp/日  FORCED: 0.221%(惩罚 0.022bp)  T0: 6.645bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 60.652%  DEV: 15.980%/21.826%  CASH: 20.14%/7.35%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 50.3%  BND: 0.00  OBJ: cash 6.676bp/down 4.080bp/bnd 174  NAV: 1.00479:time:162s
+[2026-11-29 22:43:46]TrainEpoch:8/1000:Batch:110/188:loss:170.906962  CASH+: 6.726bp/日  FORCED: 0.221%(惩罚 0.022bp)  T0: 6.675bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 60.732%  DEV: 16.029%/21.832%  CASH: 20.11%/7.29%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 51.0%  BND: 0.00  OBJ: cash 6.704bp/down 4.036bp/bnd 178  NAV: 1.00494:time:143s
+[2026-11-29 22:44:04]TrainEpoch:8/1000:Batch:120/188:loss:173.496322  CASH+: 6.767bp/日  FORCED: 0.221%(惩罚 0.022bp)  T0: 6.714bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 60.960%  DEV: 16.043%/21.835%  CASH: 19.89%/7.13%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 51.3%  BND: 0.00  OBJ: cash 6.745bp/down 3.920bp/bnd 180  NAV: 1.00516:time:125s
+[2026-11-29 22:44:23]TrainEpoch:8/1000:Batch:130/188:loss:177.957220  CASH+: 6.790bp/日  FORCED: 0.220%(惩罚 0.022bp)  T0: 6.737bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 61.121%  DEV: 16.066%/21.834%  CASH: 19.69%/6.99%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 51.8%  BND: 0.00  OBJ: cash 6.768bp/down 3.848bp/bnd 185  NAV: 1.00519:time:106s
+[2026-11-29 22:44:41]TrainEpoch:8/1000:Batch:140/188:loss:180.285532  CASH+: 6.839bp/日  FORCED: 0.220%(惩罚 0.022bp)  T0: 6.785bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 61.152%  DEV: 16.114%/21.841%  CASH: 19.65%/6.93%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 52.4%  BND: 0.00  OBJ: cash 6.817bp/down 3.820bp/bnd 187  NAV: 1.00527:time:88s
+[2026-11-29 22:44:59]TrainEpoch:8/1000:Batch:150/188:loss:183.113081  CASH+: 6.901bp/日  FORCED: 0.218%(惩罚 0.022bp)  T0: 6.844bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 61.309%  DEV: 16.137%/21.843%  CASH: 19.50%/6.81%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 52.8%  BND: 0.00  OBJ: cash 6.879bp/down 3.760bp/bnd 190  NAV: 1.00548:time:70s
+[2026-11-29 22:45:16]TrainEpoch:8/1000:Batch:160/188:loss:186.235305  CASH+: 6.905bp/日  FORCED: 0.217%(惩罚 0.022bp)  T0: 6.849bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 61.411%  DEV: 16.161%/21.844%  CASH: 19.33%/6.68%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 53.2%  BND: 0.00  OBJ: cash 6.883bp/down 3.716bp/bnd 193  NAV: 1.00540:time:51s
+[建仓] 第0天无有效收盘价的股票 21/600（占 3.5%）：底仓置 0、占位价 1.0；累计 1600 个 episode
+[2026-11-29 22:45:34]TrainEpoch:8/1000:Batch:170/188:loss:186.605420  CASH+: 6.937bp/日  FORCED: 0.218%(惩罚 0.022bp)  T0: 6.880bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 61.445%  DEV: 16.196%/21.852%  CASH: 19.28%/6.64%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 53.7%  BND: 0.00  OBJ: cash 6.915bp/down 3.695bp/bnd 194  NAV: 1.00542:time:33s
+[2026-11-29 22:45:52]TrainEpoch:8/1000:Batch:180/188:loss:188.654506  CASH+: 6.995bp/日  FORCED: 0.219%(惩罚 0.022bp)  T0: 6.941bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 61.508%  DEV: 16.226%/21.854%  CASH: 19.19%/6.57%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 54.1%  BND: 0.00  OBJ: cash 6.973bp/down 3.644bp/bnd 196  NAV: 1.00535:time:15s
+[2026-11-29 22:46:06]TrainEpoch:8/1000:Batch:188/188:loss:191.413013  CASH+: 7.007bp/日  FORCED: 0.218%(惩罚 0.022bp)  T0: 6.953bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 61.561%  DEV: 16.247%/21.854%  CASH: 19.10%/6.49%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 54.4%  BND: 0.00  OBJ: cash 6.986bp/down 3.630bp/bnd 198  NAV: 1.00531:time:0s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+验证集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=5)
+[2026-11-29 22:46:06]***验证集总Batch数:678,batchSize:3,总样本数:2034
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[2026-11-29 22:46:18]ValEpoch:8/1000:Batch:10/22:loss:169.341640  CASH+: 5.291bp/日  FORCED: 0.262%(惩罚 0.027bp)  T0: 5.217bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 54.527%  DEV: 17.430%/22.332%  CASH: 23.32%/9.09%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 65.0%  BND: 0.00  OBJ: cash 5.264bp/down 5.663bp/bnd 175  NAV: 1.01204:time:12s
+[2026-11-29 22:46:28]ValEpoch:8/1000:Batch:20/22:loss:168.403306  CASH+: 5.271bp/日  FORCED: 0.261%(惩罚 0.026bp)  T0: 5.203bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 54.448%  DEV: 17.466%/22.338%  CASH: 23.40%/9.15%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 65.3%  BND: 0.00  OBJ: cash 5.245bp/down 5.636bp/bnd 174  NAV: 1.01167:time:2s
+[2026-11-29 22:46:30]ValEpoch:8/1000:Batch:22/22:loss:169.142611  CASH+: 5.298bp/日  FORCED: 0.261%(惩罚 0.026bp)  T0: 5.229bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 54.433%  DEV: 17.470%/22.339%  CASH: 23.41%/9.14%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 65.4%  BND: 0.00  OBJ: cash 5.272bp/down 5.618bp/bnd 174  NAV: 1.01163:time:0s
+[2026-11-29 22:46:30]=====Save model to /Haowen/T0/Ex1_1_frame/pmdayV2/output/Ex1_1_s1_epoch8.pth=====
+[2026-11-29 22:46:30]MPE_Val:8/1000:loss:169.142611  CASH+: 5.298bp/日  FORCED: 0.261%(惩罚 0.026bp)  T0: 5.229bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 54.433%  DEV: 17.470%/22.339%  CASH: 23.41%/9.14%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 65.4%  BND: 0.00  OBJ: cash 5.272bp/down 5.618bp/bnd 174  NAV: 1.01163
+[MON] [2026-11-29 22:46:30] stage=Val ep=8 tot=1000 loss=169.142611 cash=5.272 down=5.618 downT=0.000 bnd=174.2 bndT=174.2 xcash=5.298 t0=5.229 carry=0.000 dev=0.000 tail=0.000 force=0.026 forcedV=0.2614% fee=0.0272% turn=54.43% devW=17.47% devMax=22.34% cashW=23.41% cashMin=9.14% gap=0.000% fail=0.00 short=0.0% out=65.4% bviol=0.00 blkB=0.00 blkS=0.00 nav=1.01163 lerr=1.73e-16 lr=5.000e-04 best=0 nobetter=7
+[2026-11-29 22:46:30]MPE_Train:8/1000:loss:191.413013  CASH+: 7.007bp/日  FORCED: 0.218%(惩罚 0.022bp)  T0: 6.953bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 61.561%  DEV: 16.247%/21.854%  CASH: 19.10%/6.49%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 54.4%  BND: 0.00  OBJ: cash 6.986bp/down 3.630bp/bnd 198  NAV: 1.00531
+[MON] [2026-11-29 22:46:30] stage=Train ep=8 tot=1000 loss=191.413013 cash=6.986 down=3.630 downT=0.000 bnd=198.3 bndT=198.3 xcash=7.007 t0=6.953 carry=-0.000 dev=0.000 tail=0.000 force=0.022 forcedV=0.2179% fee=0.0308% turn=61.56% devW=16.25% devMax=21.85% cashW=19.10% cashMin=6.49% gap=0.000% fail=0.00 short=0.0% out=54.4% bviol=0.00 blkB=0.00 blkS=0.00 nav=1.00531 lerr=1.55e-16 lr=5.000e-04
+[MON] [2026-11-29 22:46:30] stage=Epoch ep=8/1000 trloss=191.413013 valoss=169.142611 best=0 bestloss=-0.852629 bestep=1 nobetter=7 trxcash=7.007 trturn=61.56% vaxcash=5.298 vat0=5.229 vadev=0.000 vatail=0.000 vaturn=54.43% vadevW=17.47% lr=5.000e-04 eptime=366s elapsed=0.81h
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+训练集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=1)
+[2026-11-29 22:46:30]***训练集总Batch数:5997,batchSize:3,总样本数:17991
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[2026-11-29 22:46:50]TrainEpoch:9/1000:Batch:10/188:loss:212.787583  CASH+: 7.956bp/日  FORCED: 0.211%(惩罚 0.021bp)  T0: 7.922bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.050%  DEV: 16.912%/21.966%  CASH: 18.38%/5.46%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 63.3%  BND: 0.00  OBJ: cash 7.935bp/down 3.219bp/bnd 221  NAV: 1.00523:time:328s
+[2026-11-29 22:47:09]TrainEpoch:9/1000:Batch:20/188:loss:229.035166  CASH+: 7.891bp/日  FORCED: 0.209%(惩罚 0.021bp)  T0: 7.839bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.456%  DEV: 16.888%/21.938%  CASH: 17.76%/5.07%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 63.5%  BND: 0.00  OBJ: cash 7.870bp/down 2.956bp/bnd 237  NAV: 1.00654:time:310s
+[2026-11-29 22:47:27]TrainEpoch:9/1000:Batch:30/188:loss:225.308700  CASH+: 7.918bp/日  FORCED: 0.214%(惩罚 0.021bp)  T0: 7.862bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.725%  DEV: 16.864%/21.939%  CASH: 17.45%/4.81%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 63.5%  BND: 0.00  OBJ: cash 7.896bp/down 2.888bp/bnd 233  NAV: 1.00653:time:292s
+[2026-11-29 22:47:45]TrainEpoch:9/1000:Batch:40/188:loss:231.918297  CASH+: 7.888bp/日  FORCED: 0.210%(惩罚 0.021bp)  T0: 7.830bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.725%  DEV: 16.885%/21.923%  CASH: 17.32%/4.68%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 63.8%  BND: 0.00  OBJ: cash 7.867bp/down 2.902bp/bnd 240  NAV: 1.00646:time:272s
+[2026-11-29 22:48:04]TrainEpoch:9/1000:Batch:50/188:loss:227.212622  CASH+: 7.833bp/日  FORCED: 0.209%(惩罚 0.021bp)  T0: 7.772bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.344%  DEV: 16.958%/21.941%  CASH: 17.71%/4.91%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 64.4%  BND: 0.00  OBJ: cash 7.812bp/down 3.022bp/bnd 235  NAV: 1.00641:time:255s
+[2026-11-29 22:48:22]TrainEpoch:9/1000:Batch:60/188:loss:233.505989  CASH+: 7.849bp/日  FORCED: 0.209%(惩罚 0.021bp)  T0: 7.785bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.624%  DEV: 16.932%/21.926%  CASH: 17.26%/4.57%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 64.5%  BND: 0.00  OBJ: cash 7.828bp/down 2.993bp/bnd 241  NAV: 1.00657:time:235s
+[2026-11-29 22:48:41]TrainEpoch:9/1000:Batch:70/188:loss:229.839546  CASH+: 7.901bp/日  FORCED: 0.211%(惩罚 0.021bp)  T0: 7.837bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.532%  DEV: 16.954%/21.933%  CASH: 17.34%/4.59%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 64.7%  BND: 0.00  OBJ: cash 7.880bp/down 3.036bp/bnd 238  NAV: 1.00637:time:217s
+[2026-11-29 22:48:59]TrainEpoch:9/1000:Batch:80/188:loss:226.476787  CASH+: 7.908bp/日  FORCED: 0.211%(惩罚 0.021bp)  T0: 7.843bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.529%  DEV: 16.973%/21.942%  CASH: 17.40%/4.66%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 64.9%  BND: 0.00  OBJ: cash 7.887bp/down 3.011bp/bnd 234  NAV: 1.00624:time:198s
+[2026-11-29 22:49:17]TrainEpoch:9/1000:Batch:90/188:loss:227.652586  CASH+: 7.953bp/日  FORCED: 0.209%(惩罚 0.021bp)  T0: 7.890bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.514%  DEV: 16.992%/21.941%  CASH: 17.36%/4.61%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 65.2%  BND: 0.00  OBJ: cash 7.932bp/down 2.973bp/bnd 236  NAV: 1.00600:time:179s
+[2026-11-29 22:49:35]TrainEpoch:9/1000:Batch:100/188:loss:228.592518  CASH+: 7.976bp/日  FORCED: 0.210%(惩罚 0.021bp)  T0: 7.913bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.293%  DEV: 17.047%/21.944%  CASH: 17.56%/4.72%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 65.7%  BND: 0.00  OBJ: cash 7.955bp/down 3.006bp/bnd 237  NAV: 1.00602:time:161s
+[2026-11-29 22:49:53]TrainEpoch:9/1000:Batch:110/188:loss:228.382225  CASH+: 7.944bp/日  FORCED: 0.207%(惩罚 0.021bp)  T0: 7.881bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.183%  DEV: 17.081%/21.947%  CASH: 17.63%/4.73%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 66.1%  BND: 0.00  OBJ: cash 7.923bp/down 3.027bp/bnd 236  NAV: 1.00606:time:143s
+[2026-11-29 22:50:11]TrainEpoch:9/1000:Batch:120/188:loss:230.062524  CASH+: 7.970bp/日  FORCED: 0.204%(惩罚 0.020bp)  T0: 7.904bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.288%  DEV: 17.083%/21.944%  CASH: 17.44%/4.58%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 66.3%  BND: 0.00  OBJ: cash 7.949bp/down 3.023bp/bnd 238  NAV: 1.00619:time:124s
+[2026-11-29 22:50:29]TrainEpoch:9/1000:Batch:130/188:loss:227.484012  CASH+: 7.984bp/日  FORCED: 0.205%(惩罚 0.020bp)  T0: 7.921bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.302%  DEV: 17.100%/21.951%  CASH: 17.43%/4.53%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 66.5%  BND: 0.00  OBJ: cash 7.963bp/down 3.034bp/bnd 235  NAV: 1.00615:time:106s
+[2026-11-29 22:50:47]TrainEpoch:9/1000:Batch:140/188:loss:226.116646  CASH+: 7.927bp/日  FORCED: 0.205%(惩罚 0.021bp)  T0: 7.865bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 62.253%  DEV: 17.123%/21.956%  CASH: 17.41%/4.50%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 66.8%  BND: 0.00  OBJ: cash 7.907bp/down 3.128bp/bnd 234  NAV: 1.00606:time:87s
+[2026-11-29 22:51:05]TrainEpoch:9/1000:Batch:150/188:loss:279.161059  CASH+: 7.600bp/日  FORCED: 0.203%(惩罚 0.020bp)  T0: 7.543bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 61.121%  DEV: 16.921%/21.798%  CASH: 16.56%/4.24%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 67.9%  BND: 0.00  OBJ: cash 7.580bp/down 3.365bp/bnd 287  NAV: 1.00570:time:69s
+[2026-11-29 22:51:23]TrainEpoch:9/1000:Batch:160/188:loss:311.331429  CASH+: 7.194bp/日  FORCED: 0.200%(惩罚 0.020bp)  T0: 7.142bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 59.648%  DEV: 16.680%/21.642%  CASH: 15.61%/3.98%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 69.1%  BND: 0.00  OBJ: cash 7.174bp/down 3.651bp/bnd 319  NAV: 1.00537:time:51s
+[建仓] 第0天无有效收盘价的股票 16/600（占 2.7%）：底仓置 0、占位价 1.0；累计 1800 个 episode
+[2026-11-29 22:51:40]TrainEpoch:9/1000:Batch:170/188:loss:317.469993  CASH+: 6.838bp/日  FORCED: 0.197%(惩罚 0.020bp)  T0: 6.791bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 58.504%  DEV: 16.504%/21.555%  CASH: 14.78%/3.75%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 70.1%  BND: 0.00  OBJ: cash 6.819bp/down 3.900bp/bnd 324  NAV: 1.00493:time:33s
+[2026-11-29 22:51:58]TrainEpoch:9/1000:Batch:180/188:loss:332.607615  CASH+: 6.480bp/日  FORCED: 0.194%(惩罚 0.019bp)  T0: 6.437bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 57.220%  DEV: 16.286%/21.386%  CASH: 14.03%/3.54%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 71.1%  BND: 0.00  OBJ: cash 6.461bp/down 4.131bp/bnd 339  NAV: 1.00474:time:14s
+[2026-11-29 22:52:12]TrainEpoch:9/1000:Batch:188/188:loss:358.440137  CASH+: 6.206bp/日  FORCED: 0.193%(惩罚 0.019bp)  T0: 6.165bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 56.254%  DEV: 16.113%/21.226%  CASH: 13.51%/3.39%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 71.6%  BND: 0.00  OBJ: cash 6.187bp/down 4.326bp/bnd 364  NAV: 1.00456:time:0s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+验证集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=5)
+[2026-11-29 22:52:13]***验证集总Batch数:678,batchSize:3,总样本数:2034
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[2026-11-29 22:52:25]ValEpoch:9/1000:Batch:10/22:loss:652.945463  CASH+: 0.246bp/日  FORCED: 0.180%(惩罚 0.018bp)  T0: 0.262bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 35.872%  DEV: 13.105%/18.358%  CASH: 1.26%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 95.4%  BND: 0.00  OBJ: cash 0.228bp/down 6.432bp/bnd 653  NAV: 1.00600:time:13s
+[2026-11-29 22:52:35]ValEpoch:9/1000:Batch:20/22:loss:651.945880  CASH+: 0.327bp/日  FORCED: 0.179%(惩罚 0.018bp)  T0: 0.344bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 35.863%  DEV: 13.104%/18.371%  CASH: 1.26%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 95.4%  BND: 0.00  OBJ: cash 0.309bp/down 6.348bp/bnd 652  NAV: 1.00653:time:2s
+[2026-11-29 22:52:37]ValEpoch:9/1000:Batch:22/22:loss:651.726783  CASH+: 0.342bp/日  FORCED: 0.181%(惩罚 0.018bp)  T0: 0.361bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 35.857%  DEV: 13.101%/18.368%  CASH: 1.26%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 95.4%  BND: 0.00  OBJ: cash 0.324bp/down 6.337bp/bnd 652  NAV: 1.00656:time:0s
+[2026-11-29 22:52:37]=====Save model to /Haowen/T0/Ex1_1_frame/pmdayV2/output/Ex1_1_s1_epoch9.pth=====
+[2026-11-29 22:52:37]MPE_Val:9/1000:loss:651.726783  CASH+: 0.342bp/日  FORCED: 0.181%(惩罚 0.018bp)  T0: 0.361bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 35.857%  DEV: 13.101%/18.368%  CASH: 1.26%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 95.4%  BND: 0.00  OBJ: cash 0.324bp/down 6.337bp/bnd 652  NAV: 1.00656
+[MON] [2026-11-29 22:52:37] stage=Val ep=9 tot=1000 loss=651.726783 cash=0.324 down=6.337 downT=0.000 bnd=652.2 bndT=652.2 xcash=0.342 t0=0.361 carry=0.000 dev=0.000 tail=0.000 force=0.018 forcedV=0.1806% fee=0.0179% turn=35.86% devW=13.10% devMax=18.37% cashW=1.26% cashMin=0.00% gap=0.000% fail=0.00 short=0.0% out=95.4% bviol=0.00 blkB=0.01 blkS=0.00 nav=1.00656 lerr=5.87e-17 lr=5.000e-04 best=0 nobetter=8
+[2026-11-29 22:52:37]MPE_Train:9/1000:loss:358.440137  CASH+: 6.206bp/日  FORCED: 0.193%(惩罚 0.019bp)  T0: 6.165bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 56.254%  DEV: 16.113%/21.226%  CASH: 13.51%/3.39%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 71.6%  BND: 0.00  OBJ: cash 6.187bp/down 4.326bp/bnd 364  NAV: 1.00456
+[MON] [2026-11-29 22:52:37] stage=Train ep=9 tot=1000 loss=358.440137 cash=6.187 down=4.326 downT=0.000 bnd=363.5 bndT=363.5 xcash=6.206 t0=6.165 carry=0.000 dev=0.000 tail=0.000 force=0.019 forcedV=0.1926% fee=0.0281% turn=56.25% devW=16.11% devMax=21.23% cashW=13.51% cashMin=3.39% gap=0.000% fail=0.00 short=0.0% out=71.6% bviol=0.00 blkB=0.00 blkS=0.00 nav=1.00456 lerr=1.26e-16 lr=5.000e-04
+[MON] [2026-11-29 22:52:37] stage=Epoch ep=9/1000 trloss=358.440137 valoss=651.726783 best=0 bestloss=-0.852629 bestep=1 nobetter=8 trxcash=6.206 trturn=56.25% vaxcash=0.342 vat0=0.361 vadev=0.000 vatail=0.000 vaturn=35.86% vadevW=13.10% lr=5.000e-04 eptime=366s elapsed=0.91h
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.08s
+训练集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=1)
+[2026-11-29 22:52:37]***训练集总Batch数:5997,batchSize:3,总样本数:17991
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[2026-11-29 22:52:58]TrainEpoch:10/1000:Batch:10/188:loss:863.373251  CASH+: -0.439bp/日  FORCED: 0.201%(惩罚 0.020bp)  T0: -0.424bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 39.651%  DEV: 13.755%/19.714%  CASH: 1.31%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 83.0%  BND: 0.00  OBJ: cash -0.458bp/down 9.122bp/bnd 863  NAV: 0.99666:time:328s
+[2026-11-29 22:53:17]TrainEpoch:10/1000:Batch:20/188:loss:842.822734  CASH+: -0.538bp/日  FORCED: 0.211%(惩罚 0.021bp)  T0: -0.521bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.241%  DEV: 14.173%/20.127%  CASH: 1.32%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 83.5%  BND: 0.00  OBJ: cash -0.559bp/down 9.151bp/bnd 842  NAV: 0.99671:time:314s
+[2026-11-29 22:53:35]TrainEpoch:10/1000:Batch:30/188:loss:1019.442057  CASH+: -0.579bp/日  FORCED: 0.214%(惩罚 0.021bp)  T0: -0.557bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.309%  DEV: 14.082%/19.990%  CASH: 1.32%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 82.4%  BND: 0.00  OBJ: cash -0.600bp/down 9.244bp/bnd 1.02e+03  NAV: 0.99621:time:293s
+[2026-11-29 22:53:53]TrainEpoch:10/1000:Batch:40/188:loss:1294.573643  CASH+: -0.616bp/日  FORCED: 0.212%(惩罚 0.021bp)  T0: -0.593bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.087%  DEV: 13.870%/19.661%  CASH: 1.31%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 81.6%  BND: 0.00  OBJ: cash -0.636bp/down 9.356bp/bnd 1.29e+03  NAV: 0.99697:time:272s
+[2026-11-29 22:54:11]TrainEpoch:10/1000:Batch:50/188:loss:1490.215431  CASH+: -0.642bp/日  FORCED: 0.210%(惩罚 0.020bp)  T0: -0.620bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.127%  DEV: 13.787%/19.529%  CASH: 1.30%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 81.2%  BND: 0.00  OBJ: cash -0.663bp/down 9.373bp/bnd 1.49e+03  NAV: 0.99742:time:252s
+[2026-11-29 22:54:29]TrainEpoch:10/1000:Batch:60/188:loss:1561.703211  CASH+: -0.652bp/日  FORCED: 0.209%(惩罚 0.020bp)  T0: -0.629bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.313%  DEV: 13.789%/19.536%  CASH: 1.30%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 80.9%  BND: 0.00  OBJ: cash -0.673bp/down 9.369bp/bnd 1.56e+03  NAV: 0.99755:time:234s
+[2026-11-29 22:54:48]TrainEpoch:10/1000:Batch:70/188:loss:1617.346190  CASH+: -0.651bp/日  FORCED: 0.208%(惩罚 0.020bp)  T0: -0.626bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.412%  DEV: 13.768%/19.516%  CASH: 1.30%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 80.8%  BND: 0.00  OBJ: cash -0.671bp/down 9.337bp/bnd 1.62e+03  NAV: 0.99797:time:216s
+[2026-11-29 22:55:05]TrainEpoch:10/1000:Batch:80/188:loss:1650.398399  CASH+: -0.691bp/日  FORCED: 0.209%(惩罚 0.020bp)  T0: -0.667bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.505%  DEV: 13.758%/19.505%  CASH: 1.30%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 80.7%  BND: 0.00  OBJ: cash -0.712bp/down 9.379bp/bnd 1.65e+03  NAV: 0.99784:time:197s
+[2026-11-29 22:55:23]TrainEpoch:10/1000:Batch:90/188:loss:1633.293191  CASH+: -0.730bp/日  FORCED: 0.209%(惩罚 0.020bp)  T0: -0.706bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.623%  DEV: 13.784%/19.538%  CASH: 1.30%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 80.7%  BND: 0.00  OBJ: cash -0.750bp/down 9.385bp/bnd 1.63e+03  NAV: 0.99728:time:178s
+[2026-11-29 22:55:42]TrainEpoch:10/1000:Batch:100/188:loss:1612.099778  CASH+: -0.744bp/日  FORCED: 0.209%(惩罚 0.020bp)  T0: -0.720bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.710%  DEV: 13.808%/19.567%  CASH: 1.29%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 80.8%  BND: 0.00  OBJ: cash -0.764bp/down 9.398bp/bnd 1.61e+03  NAV: 0.99740:time:160s
+[2026-11-29 22:56:00]TrainEpoch:10/1000:Batch:110/188:loss:1625.894248  CASH+: -0.745bp/日  FORCED: 0.209%(惩罚 0.020bp)  T0: -0.723bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.768%  DEV: 13.808%/19.560%  CASH: 1.29%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 80.7%  BND: 0.00  OBJ: cash -0.765bp/down 9.397bp/bnd 1.63e+03  NAV: 0.99750:time:142s
+[2026-11-29 22:56:18]TrainEpoch:10/1000:Batch:120/188:loss:1628.240097  CASH+: -0.743bp/日  FORCED: 0.210%(惩罚 0.020bp)  T0: -0.721bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.768%  DEV: 13.812%/19.550%  CASH: 1.29%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 80.8%  BND: 0.00  OBJ: cash -0.763bp/down 9.392bp/bnd 1.63e+03  NAV: 0.99742:time:124s
+[2026-11-29 22:56:36]TrainEpoch:10/1000:Batch:130/188:loss:1728.237014  CASH+: -0.759bp/日  FORCED: 0.207%(惩罚 0.020bp)  T0: -0.737bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.644%  DEV: 13.721%/19.434%  CASH: 1.29%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 80.8%  BND: 0.00  OBJ: cash -0.779bp/down 9.392bp/bnd 1.73e+03  NAV: 0.99745:time:105s
+[2026-11-29 22:56:54]TrainEpoch:10/1000:Batch:140/188:loss:1839.271206  CASH+: -0.748bp/日  FORCED: 0.204%(惩罚 0.020bp)  T0: -0.726bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.166%  DEV: 13.564%/19.237%  CASH: 1.29%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 81.0%  BND: 0.00  OBJ: cash -0.767bp/down 9.375bp/bnd 1.84e+03  NAV: 0.99759:time:87s
+[2026-11-29 22:57:13]TrainEpoch:10/1000:Batch:150/188:loss:1893.198438  CASH+: -0.754bp/日  FORCED: 0.201%(惩罚 0.020bp)  T0: -0.733bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 40.858%  DEV: 13.423%/19.065%  CASH: 1.29%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 81.1%  BND: 0.00  OBJ: cash -0.774bp/down 9.388bp/bnd 1.89e+03  NAV: 0.99745:time:69s
+[建仓] 第0天无有效收盘价的股票 53/600（占 8.8%）：底仓置 0、占位价 1.0；累计 2000 个 episode
+[2026-11-29 22:57:31]TrainEpoch:10/1000:Batch:160/188:loss:1882.369708  CASH+: -0.750bp/日  FORCED: 0.201%(惩罚 0.020bp)  T0: -0.729bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.045%  DEV: 13.395%/19.039%  CASH: 1.29%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 80.6%  BND: 0.00  OBJ: cash -0.769bp/down 9.389bp/bnd 1.88e+03  NAV: 0.99751:time:51s
+[2026-11-29 22:57:49]TrainEpoch:10/1000:Batch:170/188:loss:1850.372150  CASH+: -0.733bp/日  FORCED: 0.202%(惩罚 0.020bp)  T0: -0.712bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.289%  DEV: 13.421%/19.080%  CASH: 1.29%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 80.3%  BND: 0.00  OBJ: cash -0.753bp/down 9.383bp/bnd 1.85e+03  NAV: 0.99756:time:33s
+[2026-11-29 22:58:08]TrainEpoch:10/1000:Batch:180/188:loss:1815.708459  CASH+: -0.721bp/日  FORCED: 0.202%(惩罚 0.020bp)  T0: -0.700bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.525%  DEV: 13.457%/19.135%  CASH: 1.29%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 80.0%  BND: 0.00  OBJ: cash -0.741bp/down 9.379bp/bnd 1.81e+03  NAV: 0.99758:time:15s
+[2026-11-29 22:58:23]TrainEpoch:10/1000:Batch:188/188:loss:1788.822372  CASH+: -0.719bp/日  FORCED: 0.202%(惩罚 0.020bp)  T0: -0.699bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.713%  DEV: 13.488%/19.181%  CASH: 1.29%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 79.8%  BND: 0.00  OBJ: cash -0.739bp/down 9.374bp/bnd 1.79e+03  NAV: 0.99757:time:0s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+验证集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=5)
+[2026-11-29 22:58:24]***验证集总Batch数:678,batchSize:3,总样本数:2034
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[2026-11-29 22:58:35]ValEpoch:10/1000:Batch:10/22:loss:686.148284  CASH+: 0.349bp/日  FORCED: 0.223%(惩罚 0.022bp)  T0: 0.360bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 45.755%  DEV: 15.788%/21.324%  CASH: 1.39%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 91.7%  BND: 0.00  OBJ: cash 0.326bp/down 6.339bp/bnd 686  NAV: 1.00759:time:12s
+[2026-11-29 22:58:46]ValEpoch:10/1000:Batch:20/22:loss:687.936437  CASH+: 0.332bp/日  FORCED: 0.223%(惩罚 0.022bp)  T0: 0.347bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 45.884%  DEV: 15.828%/21.361%  CASH: 1.40%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 91.7%  BND: 0.00  OBJ: cash 0.310bp/down 6.420bp/bnd 688  NAV: 1.00662:time:2s
+[2026-11-29 22:58:48]ValEpoch:10/1000:Batch:22/22:loss:689.547630  CASH+: 0.318bp/日  FORCED: 0.225%(惩罚 0.022bp)  T0: 0.333bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 45.890%  DEV: 15.829%/21.362%  CASH: 1.40%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 91.7%  BND: 0.00  OBJ: cash 0.296bp/down 6.441bp/bnd 689  NAV: 1.00657:time:0s
+[2026-11-29 22:58:48]=====Save model to /Haowen/T0/Ex1_1_frame/pmdayV2/output/Ex1_1_s1_epoch10.pth=====
+[2026-11-29 22:58:48]MPE_Val:10/1000:loss:689.547630  CASH+: 0.318bp/日  FORCED: 0.225%(惩罚 0.022bp)  T0: 0.333bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 45.890%  DEV: 15.829%/21.362%  CASH: 1.40%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 91.7%  BND: 0.00  OBJ: cash 0.296bp/down 6.441bp/bnd 689  NAV: 1.00657
+[MON] [2026-11-29 22:58:48] stage=Val ep=10 tot=1000 loss=689.547630 cash=0.296 down=6.441 downT=0.000 bnd=689.3 bndT=689.3 xcash=0.318 t0=0.333 carry=0.000 dev=0.000 tail=0.000 force=0.022 forcedV=0.2249% fee=0.0229% turn=45.89% devW=15.83% devMax=21.36% cashW=1.40% cashMin=0.00% gap=0.000% fail=0.00 short=0.0% out=91.7% bviol=0.00 blkB=0.01 blkS=0.00 nav=1.00657 lerr=6.04e-17 lr=5.000e-04 best=0 nobetter=9
+[2026-11-29 22:58:48]MPE_Train:10/1000:loss:1788.822372  CASH+: -0.719bp/日  FORCED: 0.202%(惩罚 0.020bp)  T0: -0.699bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 41.713%  DEV: 13.488%/19.181%  CASH: 1.29%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 79.8%  BND: 0.00  OBJ: cash -0.739bp/down 9.374bp/bnd 1.79e+03  NAV: 0.99757
+[MON] [2026-11-29 22:58:48] stage=Train ep=10 tot=1000 loss=1788.822372 cash=-0.739 down=9.374 downT=0.000 bnd=1789 bndT=1789 xcash=-0.719 t0=-0.699 carry=-0.000 dev=0.000 tail=0.000 force=0.020 forcedV=0.2019% fee=0.0209% turn=41.71% devW=13.49% devMax=19.18% cashW=1.29% cashMin=0.00% gap=0.000% fail=0.00 short=0.0% out=79.8% bviol=0.00 blkB=0.01 blkS=0.00 nav=0.99757 lerr=6.00e-17 lr=5.000e-04
+[MON] [2026-11-29 22:58:48] stage=Epoch ep=10/1000 trloss=1788.822372 valoss=689.547630 best=0 bestloss=-0.852629 bestep=1 nobetter=9 trxcash=-0.719 trturn=41.71% vaxcash=0.318 vat0=0.333 vadev=0.000 vatail=0.000 vaturn=45.89% vadevW=15.83% lr=5.000e-04 eptime=369s elapsed=1.02h
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+训练集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=1)
+[2026-11-29 22:58:48]***训练集总Batch数:5997,batchSize:3,总样本数:17991
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[2026-11-29 22:59:09]TrainEpoch:11/1000:Batch:10/188:loss:1176.403186  CASH+: -0.525bp/日  FORCED: 0.168%(惩罚 0.017bp)  T0: -0.502bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.178%  DEV: 14.248%/20.250%  CASH: 1.32%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.6%  BND: 0.00  OBJ: cash -0.541bp/down 8.995bp/bnd 1.18e+03  NAV: 0.99931:time:332s
+[2026-11-29 22:59:27]TrainEpoch:11/1000:Batch:20/188:loss:1173.542442  CASH+: -0.669bp/日  FORCED: 0.187%(惩罚 0.018bp)  T0: -0.649bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.284%  DEV: 14.268%/20.275%  CASH: 1.32%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.6%  BND: 0.00  OBJ: cash -0.687bp/down 9.219bp/bnd 1.17e+03  NAV: 0.99751:time:309s
+[2026-11-29 22:59:45]TrainEpoch:11/1000:Batch:30/188:loss:1174.716570  CASH+: -0.656bp/日  FORCED: 0.200%(惩罚 0.020bp)  T0: -0.635bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.452%  DEV: 14.294%/20.310%  CASH: 1.33%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.5%  BND: 0.00  OBJ: cash -0.676bp/down 9.288bp/bnd 1.17e+03  NAV: 0.99680:time:289s
+[2026-11-29 23:00:03]TrainEpoch:11/1000:Batch:40/188:loss:1174.027674  CASH+: -0.691bp/日  FORCED: 0.206%(惩罚 0.020bp)  T0: -0.667bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.517%  DEV: 14.305%/20.322%  CASH: 1.33%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.5%  BND: 0.00  OBJ: cash -0.711bp/down 9.399bp/bnd 1.17e+03  NAV: 0.99606:time:271s
+[2026-11-29 23:00:21]TrainEpoch:11/1000:Batch:50/188:loss:1172.641017  CASH+: -0.669bp/日  FORCED: 0.203%(惩罚 0.020bp)  T0: -0.646bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.636%  DEV: 14.326%/20.338%  CASH: 1.34%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.5%  BND: 0.00  OBJ: cash -0.689bp/down 9.367bp/bnd 1.17e+03  NAV: 0.99635:time:251s
+[2026-11-29 23:00:39]TrainEpoch:11/1000:Batch:60/188:loss:1170.346358  CASH+: -0.614bp/日  FORCED: 0.205%(惩罚 0.020bp)  T0: -0.591bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.714%  DEV: 14.338%/20.338%  CASH: 1.34%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.5%  BND: 0.00  OBJ: cash -0.634bp/down 9.332bp/bnd 1.17e+03  NAV: 0.99689:time:232s
+[2026-11-29 23:00:57]TrainEpoch:11/1000:Batch:70/188:loss:1169.556274  CASH+: -0.591bp/日  FORCED: 0.204%(惩罚 0.020bp)  T0: -0.570bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.771%  DEV: 14.347%/20.345%  CASH: 1.34%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.5%  BND: 0.00  OBJ: cash -0.611bp/down 9.320bp/bnd 1.17e+03  NAV: 0.99707:time:213s
+[2026-11-29 23:01:14]TrainEpoch:11/1000:Batch:80/188:loss:1170.589595  CASH+: -0.592bp/日  FORCED: 0.205%(惩罚 0.020bp)  T0: -0.572bp(CARRY 0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.828%  DEV: 14.349%/20.345%  CASH: 1.34%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.5%  BND: 0.00  OBJ: cash -0.612bp/down 9.329bp/bnd 1.17e+03  NAV: 0.99707:time:195s
+[2026-11-29 23:01:32]TrainEpoch:11/1000:Batch:90/188:loss:1169.857601  CASH+: -0.583bp/日  FORCED: 0.205%(惩罚 0.020bp)  T0: -0.564bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.903%  DEV: 14.358%/20.352%  CASH: 1.34%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.5%  BND: 0.00  OBJ: cash -0.603bp/down 9.283bp/bnd 1.17e+03  NAV: 0.99734:time:176s
+[2026-11-29 23:01:50]TrainEpoch:11/1000:Batch:100/188:loss:1169.992472  CASH+: -0.565bp/日  FORCED: 0.206%(惩罚 0.020bp)  T0: -0.547bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.993%  DEV: 14.369%/20.359%  CASH: 1.35%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.4%  BND: 0.00  OBJ: cash -0.585bp/down 9.254bp/bnd 1.17e+03  NAV: 0.99767:time:158s
+[2026-11-29 23:02:08]TrainEpoch:11/1000:Batch:110/188:loss:1170.648145  CASH+: -0.561bp/日  FORCED: 0.206%(惩罚 0.020bp)  T0: -0.544bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 47.089%  DEV: 14.379%/20.365%  CASH: 1.35%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.4%  BND: 0.00  OBJ: cash -0.581bp/down 9.242bp/bnd 1.17e+03  NAV: 0.99764:time:140s
+[2026-11-29 23:02:26]TrainEpoch:11/1000:Batch:120/188:loss:1171.844646  CASH+: -0.541bp/日  FORCED: 0.207%(惩罚 0.020bp)  T0: -0.523bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 47.177%  DEV: 14.387%/20.368%  CASH: 1.35%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.4%  BND: 0.00  OBJ: cash -0.561bp/down 9.262bp/bnd 1.17e+03  NAV: 0.99786:time:122s
+[2026-11-29 23:02:44]TrainEpoch:11/1000:Batch:130/188:loss:1173.110858  CASH+: -0.532bp/日  FORCED: 0.208%(惩罚 0.020bp)  T0: -0.513bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 47.271%  DEV: 14.394%/20.370%  CASH: 1.35%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.3%  BND: 0.00  OBJ: cash -0.553bp/down 9.270bp/bnd 1.17e+03  NAV: 0.99794:time:104s
+[2026-11-29 23:03:02]TrainEpoch:11/1000:Batch:140/188:loss:1173.281232  CASH+: -0.520bp/日  FORCED: 0.207%(惩罚 0.020bp)  T0: -0.501bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 47.338%  DEV: 14.399%/20.370%  CASH: 1.35%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.3%  BND: 0.00  OBJ: cash -0.540bp/down 9.240bp/bnd 1.17e+03  NAV: 0.99813:time:86s
+[建仓] 第0天无有效收盘价的股票 15/600（占 2.5%）：底仓置 0、占位价 1.0；累计 2200 个 episode
+[2026-11-29 23:03:20]TrainEpoch:11/1000:Batch:150/188:loss:1172.938373  CASH+: -0.540bp/日  FORCED: 0.207%(惩罚 0.020bp)  T0: -0.522bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 47.425%  DEV: 14.407%/20.375%  CASH: 1.36%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.2%  BND: 0.00  OBJ: cash -0.561bp/down 9.244bp/bnd 1.17e+03  NAV: 0.99789:time:68s
+[2026-11-29 23:03:37]TrainEpoch:11/1000:Batch:160/188:loss:1172.598250  CASH+: -0.542bp/日  FORCED: 0.207%(惩罚 0.020bp)  T0: -0.524bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 47.501%  DEV: 14.415%/20.380%  CASH: 1.36%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.2%  BND: 0.00  OBJ: cash -0.563bp/down 9.226bp/bnd 1.17e+03  NAV: 0.99784:time:50s
+[2026-11-29 23:03:55]TrainEpoch:11/1000:Batch:170/188:loss:1172.439829  CASH+: -0.556bp/日  FORCED: 0.207%(惩罚 0.020bp)  T0: -0.538bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 47.586%  DEV: 14.423%/20.385%  CASH: 1.36%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.2%  BND: 0.00  OBJ: cash -0.576bp/down 9.220bp/bnd 1.17e+03  NAV: 0.99778:time:32s
+[2026-11-29 23:04:13]TrainEpoch:11/1000:Batch:180/188:loss:1172.393413  CASH+: -0.565bp/日  FORCED: 0.206%(惩罚 0.020bp)  T0: -0.547bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 47.682%  DEV: 14.434%/20.391%  CASH: 1.36%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.1%  BND: 0.00  OBJ: cash -0.585bp/down 9.209bp/bnd 1.17e+03  NAV: 0.99767:time:14s
+[2026-11-29 23:04:27]TrainEpoch:11/1000:Batch:188/188:loss:1173.852734  CASH+: -0.569bp/日  FORCED: 0.206%(惩罚 0.020bp)  T0: -0.552bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 47.758%  DEV: 14.439%/20.393%  CASH: 1.36%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.1%  BND: 0.00  OBJ: cash -0.589bp/down 9.218bp/bnd 1.17e+03  NAV: 0.99763:time:0s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+验证集参数配置：Namespace(data_name='tick_121f_mmap', data_root='/data/ch_tick_121f_5m_mmap_2015_2026', scaler_info_path='/data/ch_tick_121f_5m_mmap_2015_2026/scaler_info.json', batch_size=3, L=11, sicount=200, all_stocks=False, day_bar_shape=True, shuffle=True, num_workers=2, stride=5)
+[2026-11-29 23:04:28]***验证集总Batch数:678,batchSize:3,总样本数:2034
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[mmap训练] split=20200101..20211231 窗口=96 样本=2032 batch=678 初始化=0.01s
+[2026-11-29 23:04:40]ValEpoch:11/1000:Batch:10/22:loss:669.466636  CASH+: 0.227bp/日  FORCED: 0.225%(惩罚 0.022bp)  T0: 0.240bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.653%  DEV: 15.950%/21.324%  CASH: 1.46%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 90.2%  BND: 0.00  OBJ: cash 0.205bp/down 6.545bp/bnd 670  NAV: 1.00669:time:12s
+[2026-11-29 23:04:50]ValEpoch:11/1000:Batch:20/22:loss:670.911056  CASH+: 0.296bp/日  FORCED: 0.225%(惩罚 0.022bp)  T0: 0.310bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.577%  DEV: 15.929%/21.318%  CASH: 1.45%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 90.2%  BND: 0.00  OBJ: cash 0.273bp/down 6.392bp/bnd 671  NAV: 1.00728:time:2s
+[2026-11-29 23:04:51]ValEpoch:11/1000:Batch:22/22:loss:670.388221  CASH+: 0.288bp/日  FORCED: 0.226%(惩罚 0.023bp)  T0: 0.302bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.569%  DEV: 15.928%/21.319%  CASH: 1.45%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 90.2%  BND: 0.00  OBJ: cash 0.266bp/down 6.387bp/bnd 671  NAV: 1.00719:time:0s
+[2026-11-29 23:04:51]=====Save model to /Haowen/T0/Ex1_1_frame/pmdayV2/output/Ex1_1_s1_epoch11.pth=====
+[2026-11-29 23:04:51]****Early stopping****
+[2026-11-29 23:04:51]MPE_Val:11/1000:loss:670.388221  CASH+: 0.288bp/日  FORCED: 0.226%(惩罚 0.023bp)  T0: 0.302bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 46.569%  DEV: 15.928%/21.319%  CASH: 1.45%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 90.2%  BND: 0.00  OBJ: cash 0.266bp/down 6.387bp/bnd 671  NAV: 1.00719
+[MON] [2026-11-29 23:04:51] stage=Val ep=11 tot=1000 loss=670.388221 cash=0.266 down=6.387 downT=0.000 bnd=670.6 bndT=670.6 xcash=0.288 t0=0.302 carry=-0.000 dev=0.000 tail=0.000 force=0.023 forcedV=0.2264% fee=0.0233% turn=46.57% devW=15.93% devMax=21.32% cashW=1.45% cashMin=0.00% gap=0.000% fail=0.00 short=0.0% out=90.2% bviol=0.00 blkB=0.01 blkS=0.00 nav=1.00719 lerr=6.08e-17 lr=5.000e-04 best=0 nobetter=10
+[2026-11-29 23:04:51]MPE_Train:11/1000:loss:1173.852734  CASH+: -0.569bp/日  FORCED: 0.206%(惩罚 0.020bp)  T0: -0.552bp(CARRY -0.000)  SHAPE: dev 0.000bp/tail 0.000bp  TURN: 47.758%  DEV: 14.439%/20.393%  CASH: 1.36%/0.00%  GAP: 0.000%  FAIL: 0.0  SHORT: 0.0%  OUT: 75.1%  BND: 0.00  OBJ: cash -0.589bp/down 9.218bp/bnd 1.17e+03  NAV: 0.99763
+[MON] [2026-11-29 23:04:51] stage=Train ep=11 tot=1000 loss=1173.852734 cash=-0.589 down=9.218 downT=0.000 bnd=1173 bndT=1173 xcash=-0.569 t0=-0.552 carry=-0.000 dev=0.000 tail=0.000 force=0.020 forcedV=0.2063% fee=0.0239% turn=47.76% devW=14.44% devMax=20.39% cashW=1.36% cashMin=0.00% gap=0.000% fail=0.00 short=0.0% out=75.1% bviol=0.00 blkB=0.01 blkS=0.00 nav=0.99763 lerr=6.18e-17 lr=5.000e-04
+[MON] [2026-11-29 23:04:51] stage=Epoch ep=11/1000 trloss=1173.852734 valoss=670.388221 best=0 bestloss=-0.852629 bestep=1 nobetter=10 trxcash=-0.569 trturn=47.76% vaxcash=0.288 vat0=0.302 vadev=0.000 vatail=0.000 vaturn=46.57% vadevW=15.93% lr=5.000e-04 eptime=362s elapsed=1.12h
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[mmap训练] split=20150101..20191231 窗口=1067 样本=17989 batch=5997 初始化=0.09s
+[2026-11-29 23:04:52]TrainingDone.
